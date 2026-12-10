@@ -1,0 +1,5 @@
+# Article 17. Abolition of Untouchability
+
+*Part III · Right to Equality*
+
+“Untouchability” is abolished and its practice in any form is forbidden. The enforcement of any disability arising out of “Untouchability” shall be an offence punishable in accordance with law.

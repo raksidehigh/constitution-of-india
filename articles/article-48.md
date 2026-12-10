@@ -1,0 +1,5 @@
+# Article 48. Organisation of agriculture and animal husbandry
+
+*Part IV*
+
+The State shall endeavour to organise agriculture and animal husbandry on modern and scientific lines and shall, in particular, take steps for preserving and improving the breeds, and prohibiting the slaughter, of cows and calves and other milch and draught cattle.

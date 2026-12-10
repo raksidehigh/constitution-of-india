@@ -1,0 +1,5 @@
+# Article 371E. Establishment of Central University in Andhra Pradesh
+
+*Part XXI*
+
+Parliament may by law provide for the establishment of a University in the State of Andhra Pradesh.]

@@ -1,0 +1,5 @@
+*.pdf
+raw.txt
+out/
+__pycache__/
+.DS_Store

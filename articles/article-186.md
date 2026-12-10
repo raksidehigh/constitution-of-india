@@ -1,0 +1,5 @@
+# Article 186. Salaries and allowances of the Speaker and Deputy Speaker and the Chairman and Deputy Chairman
+
+*Part VI · Chapter III — The State Legislature · Officers of the State Legislature*
+
+There shall be paid to the Speaker and the Deputy Speaker of the Legislative Assembly, and to the Chairman and the Deputy Chairman of the Legislative Council, such salaries and allowances as may be respectively fixed by the Legislature of the State by law and, until provision in that behalf is so made, such salaries and allowances as are specified in the Second Schedule.

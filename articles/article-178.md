@@ -1,0 +1,5 @@
+# Article 178. The Speaker and Deputy Speaker of the Legislative Assembly
+
+*Part VI · Chapter III — The State Legislature · Officers of the State Legislature*
+
+Every Legislative Assembly of a State shall, as soon as may be, choose two members of the Assembly to be respectively Speaker and Deputy Speaker thereof and, so often as the office of Speaker or Deputy Speaker becomes vacant, the Assembly shall choose another member to be Speaker or Deputy Speaker, as the case may be.

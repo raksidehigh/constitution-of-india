@@ -1,0 +1,5 @@
+# Article 41. Right to work, to education and to public assistance in certain cases
+
+*Part IV*
+
+The State shall, within the limits of its economic capacity and development, make effective provision for securing the right to work, to education and to public assistance in cases of unemployment, old age, sickness and disablement, and in other cases of undeserved want.

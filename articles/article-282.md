@@ -1,0 +1,5 @@
+# Article 282. Expenditure defrayable by the Union or a State out of its revenues
+
+*Part XII · Chapter I — Finance · Miscellaneous Financial Provisions*
+
+The Union or a State may make any grants for any public purpose, notwithstanding that the purpose is not one with respect to which Parliament or the Legislature of the State, as the case may be, may make laws.

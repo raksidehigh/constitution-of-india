@@ -1,0 +1,115 @@
+# Constitution of India: clean, machine-readable text
+
+The full Constitution of India as plain files: one Markdown file per Article, plus a single JSON file. Made for people, search tools and AI agents.
+
+> **Unofficial copy.** Built from the government PDF. Always check important text against the official source.
+
+## Version
+
+| | |
+|---|---|
+| Text as on | **10 September 2026** |
+| Amendments included | up to the **Constitution (One Hundred and Sixth Amendment) Act, 2023** |
+| Also includes | Kerala (Alteration of Name) Act, 2026 ("Keralam") |
+| Not yet included | Constitution (132nd Amendment) Bill, 2026: passed by Parliament in Dec 2026, waiting for state ratification and President's assent |
+| Source | "The Constitution of India 2026 (English Version)", Legislative Department, Ministry of Law and Justice, legislative.gov.in (uploaded 15/10/2026) |
+
+## What's inside
+
+```
+preamble.md
+articles/article-1.md … article-395.md      501 files (incl. 21A, 243ZH, 371J …)
+schedules/schedule-01.md … schedule-12.md
+data/constitution.json                      everything in one file
+scripts/build.py                            PDF → these files
+scripts/check_against_pdf.py                checks the output against the PDF text
+scripts/stats.py                            quick sanity checks
+```
+
+**Counts:** 26 Parts, 501 Articles (35 of them omitted), 12 Schedules, 3 Appendices, 779 amendment footnotes.
+
+## How an Article looks
+
+```markdown
+# Article 21A. Right to education
+
+*Part III · Right to Freedom*
+
+The State shall provide free and compulsory education to all children of the age of six to fourteen years in such manner as the State may, by law, determine.]
+
+---
+
+[^25]: Ins. by the Constitution (Eighty-sixth Amendment) Act, 2002, s. 2 (w.e.f. 1-4-2010).
+```
+
+- `[^25]` marks text changed by an amendment. The note at the bottom says which Act changed it, and when.
+- Square brackets `[ … ]` show where amended text starts and ends, the same as in the official book.
+- `***` means words were removed by an amendment (also as in the book).
+
+## JSON shape
+
+```json
+{
+  "meta": { "as_on": "10 September 2026", "counts": { "articles": 501 } },
+  "preamble": "WE, THE PEOPLE OF INDIA, …",
+  "parts": [ { "number": "III", "title": "Fundamental Rights", "footnotes": [] } ],
+  "articles": [
+    {
+      "number": "21",
+      "title": "Protection of life and personal liberty",
+      "part": "III",
+      "chapter": null,
+      "heading": "Right to Freedom",
+      "page": 42,
+      "omitted": false,
+      "text": "No person shall be deprived of his life or personal liberty except according to procedure established by law.",
+      "footnotes": []
+    }
+  ],
+  "schedules": [ { "number": 1, "name": "First Schedule", "text": "…", "footnotes": [] } ],
+  "appendices": [ { "number": "I", "text": "…", "footnotes": [] } ]
+}
+```
+
+In `text`, each line is one clause or sub-clause: `(1)`, `(a)`, `(i)`, `Provided that…`, and so on.
+
+## How it was checked
+
+- Every Article number matches the official **Contents** list at the front of the book. Nothing is missing and the order is the same.
+- 98.8% of 8-word chunks in the Article text match the PDF text exactly. The rest are chunks that cross a page break, where the PDF puts footnotes in the middle of the sentence.
+- Every footnote marker has its footnote text.
+
+## Known limits (v1)
+
+- **Schedule tables are flattened.** Tables in the First Schedule (state names / territories), the Seventh Schedule lists and Appendix I (enclave tables) come out as plain text, and some columns run together. The Articles are not affected.
+- **Article 238** is not printed in the book at all, because the whole of Part VII was omitted. It is kept here as an "omitted" placeholder.
+- One footnote in Appendix I ("Corrected vide …") is not linked to a spot in the text.
+- The Preface of the source PDF wrongly calls it the "diglot" edition. That is a mistake in the source file and doesn't affect the text.
+
+## Contributing
+
+Found a mistake? Open an issue with:
+- the Article number
+- what the text says here
+- what the official PDF says (with its page number)
+
+## License
+
+- Code in `scripts/`: MIT. See [LICENSE](LICENSE).
+- The Constitution text is from the Legislative Department, Ministry of Law and Justice, Government of India. It is not covered by the MIT license.
+
+## Rebuild from the PDF
+
+```bash
+pip install pymupdf
+python3 scripts/build.py constitution.pdf out/
+pdftotext constitution.pdf raw.txt            # from poppler-utils
+python3 scripts/check_against_pdf.py out/constitution.json raw.txt
+```
+
+## Updating when a new amendment becomes law
+
+1. Download that Amendment Act (a short PDF) from legislative.gov.in.
+2. Edit only the Articles or Schedules it changes, and add a footnote saying which Act changed them.
+3. Update `meta` in the JSON and the Version table above.
+4. Make one commit per amendment, e.g. `132nd Amendment Act, 2026`. Then `git log` becomes the amendment history.

@@ -1,0 +1,9 @@
+# Article 39A. Equal justice and free legal aid
+
+*Part IV*
+
+The State shall secure that the operation of the legal system promotes justice, on a basis of equal opportunity, and shall, in particular, provide free legal aid, by suitable legislation or schemes or in any other way, to ensure that opportunities for securing justice are not denied to any citizen by reason of economic or other disabilities.]
+
+---
+
+[^53]: Ins. by s. 8, ibid. (w.e.f. 3-1-1977).

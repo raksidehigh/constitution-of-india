@@ -1,0 +1,5 @@
+# Article 44. Uniform civil code for the citizens
+
+*Part IV*
+
+The State shall endeavour to secure for the citizens a uniform civil code throughout the territory of India.
