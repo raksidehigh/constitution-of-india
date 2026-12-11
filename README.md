@@ -11,7 +11,7 @@ The full Constitution of India as plain files: one Markdown file per Article, pl
 | Text as on | **10 September 2026** |
 | Amendments included | up to the **Constitution (One Hundred and Sixth Amendment) Act, 2023** |
 | Also includes | Kerala (Alteration of Name) Act, 2026 ("Keralam") |
-| Not yet included | Constitution (132nd Amendment) Bill, 2026: passed by Parliament in Dec 2026, waiting for state ratification and President's assent |
+| Not yet included | Constitution (132nd Amendment) Bill, 2026: passed by Parliament and ratified by the states in Dec 2026, waiting for President's assent. Once signed, it becomes the **Constitution (107th Amendment) Act, 2026** (Bill numbers and Act numbers are different). |
 | Source | "The Constitution of India 2026 (English Version)", Legislative Department, Ministry of Law and Justice, legislative.gov.in (uploaded 15/10/2026) |
 
 ## What's inside
@@ -88,10 +88,8 @@ In `text`, each line is one clause or sub-clause: `(1)`, `(a)`, `(i)`, `Provided
 
 ## Contributing
 
-Found a mistake? Open an issue with:
-- the Article number
-- what the text says here
-- what the official PDF says (with its page number)
+- **Found a mistake?** Open an issue using the **Text error** form.
+- **A new amendment is out?** Open an issue using the **New amendment** form.
 
 ## License
 

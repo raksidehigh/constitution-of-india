@@ -1,0 +1,22 @@
+name: New amendment
+description: A new Constitution (Amendment) Act that isn't included yet
+title: "[New amendment] "
+labels: ["new-amendment"]
+body:
+  - type: input
+    id: act
+    attributes:
+      label: Name of the Act
+      placeholder: "The Constitution (One Hundred and Seventh Amendment) Act, 2026"
+    validations:
+      required: true
+  - type: input
+    id: dates
+    attributes:
+      label: Date of President's assent / date it comes into force
+  - type: input
+    id: link
+    attributes:
+      label: Link to the official text (Gazette or legislative.gov.in)
+    validations:
+      required: true

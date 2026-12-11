@@ -1,0 +1,35 @@
+name: Text error
+description: The text here doesn't match the official Constitution
+title: "[Text error] Article "
+labels: ["text-error"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where is the error?
+      description: Article, Schedule or Preamble
+      placeholder: "Article 21A / Seventh Schedule, List II, entry 5"
+    validations:
+      required: true
+  - type: textarea
+    id: here
+    attributes:
+      label: What this repo says
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: official
+    attributes:
+      label: What the official text says
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: PDF name and page number, or a link
+      placeholder: "The Constitution of India 2026 (English Version), page 42"
+    validations:
+      required: true
