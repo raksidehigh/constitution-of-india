@@ -1,0 +1,4598 @@
+{
+ "meta": {
+  "title": "The Constitution of India",
+  "as_on": "10 September 2026",
+  "amendments_included_up_to": "The Constitution (One Hundred and Sixth Amendment) Act, 2023",
+  "also_includes": [
+   "The Kerala (Alteration of Name) Act, 2026 (18 of 2026)"
+  ],
+  "source": "Legislative Department, Ministry of Law and Justice — 'The Constitution of India 2026 (English Version)', uploaded 15/10/2026, legislative.gov.in",
+  "note": "Unofficial machine-readable copy. Always check against the official PDF.",
+  "counts": {
+   "parts": 26,
+   "articles": 501,
+   "articles_omitted": 35,
+   "schedules": 12,
+   "appendices": 3,
+   "footnotes": 779
+  },
+  "raw_base": "https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/",
+  "full_json": "https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/data/constitution.json"
+ },
+ "preamble": {
+  "path": "preamble.md"
+ },
+ "articles": [
+  {
+   "number": "1",
+   "title": "Name and territory of the Union",
+   "part": "I",
+   "part_title": "The Union and its Territory",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-1.md"
+  },
+  {
+   "number": "2",
+   "title": "Admission or establishment of new States",
+   "part": "I",
+   "part_title": "The Union and its Territory",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-2.md"
+  },
+  {
+   "number": "2A",
+   "title": "Sikkim to be associated with the Union",
+   "part": "I",
+   "part_title": "The Union and its Territory",
+   "omitted": true,
+   "amended": true,
+   "path": "articles/article-2A.md"
+  },
+  {
+   "number": "3",
+   "title": "Formation of new States and alteration of areas, boundaries or names of existing States",
+   "part": "I",
+   "part_title": "The Union and its Territory",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-3.md"
+  },
+  {
+   "number": "4",
+   "title": "Laws made under articles 2 and 3 to provide for the amendment of the First and the Fourth Schedules and supplemental, incidental and consequential matters",
+   "part": "I",
+   "part_title": "The Union and its Territory",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-4.md"
+  },
+  {
+   "number": "5",
+   "title": "Citizenship at the commencement of the Constitution",
+   "part": "II",
+   "part_title": "Citizenship",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-5.md"
+  },
+  {
+   "number": "6",
+   "title": "Rights of citizenship of certain persons who have migrated to India from Pakistan",
+   "part": "II",
+   "part_title": "Citizenship",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-6.md"
+  },
+  {
+   "number": "7",
+   "title": "Rights of citizenship of certain migrants to Pakistan",
+   "part": "II",
+   "part_title": "Citizenship",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-7.md"
+  },
+  {
+   "number": "8",
+   "title": "Rights of citizenship of certain persons of Indian origin residing outside India",
+   "part": "II",
+   "part_title": "Citizenship",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-8.md"
+  },
+  {
+   "number": "9",
+   "title": "Persons voluntarily acquiring citizenship of a foreign State not to be citizens",
+   "part": "II",
+   "part_title": "Citizenship",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-9.md"
+  },
+  {
+   "number": "10",
+   "title": "Continuance of the rights of citizenship",
+   "part": "II",
+   "part_title": "Citizenship",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-10.md"
+  },
+  {
+   "number": "11",
+   "title": "Parliament to regulate the right of citizenship by law",
+   "part": "II",
+   "part_title": "Citizenship",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-11.md"
+  },
+  {
+   "number": "12",
+   "title": "Definition",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-12.md"
+  },
+  {
+   "number": "13",
+   "title": "Laws inconsistent with or in derogation of the fundamental rights",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-13.md"
+  },
+  {
+   "number": "14",
+   "title": "Equality before law",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-14.md"
+  },
+  {
+   "number": "15",
+   "title": "Prohibition of discrimination on grounds of religion, race, caste, sex or place of birth",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-15.md"
+  },
+  {
+   "number": "16",
+   "title": "Equality of opportunity in matters of public employment",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-16.md"
+  },
+  {
+   "number": "17",
+   "title": "Abolition of Untouchability",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-17.md"
+  },
+  {
+   "number": "18",
+   "title": "Abolition of titles",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-18.md"
+  },
+  {
+   "number": "19",
+   "title": "Protection of certain rights regarding freedom of speech, etc.",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-19.md"
+  },
+  {
+   "number": "20",
+   "title": "Protection in respect of conviction for offences",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-20.md"
+  },
+  {
+   "number": "21",
+   "title": "Protection of life and personal liberty",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-21.md"
+  },
+  {
+   "number": "21A",
+   "title": "Right to education",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-21A.md"
+  },
+  {
+   "number": "22",
+   "title": "Protection against arrest and detention in certain cases",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-22.md"
+  },
+  {
+   "number": "23",
+   "title": "Prohibition of traffic in human beings and forced labour",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-23.md"
+  },
+  {
+   "number": "24",
+   "title": "Prohibition of employment of children in factories, etc.",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-24.md"
+  },
+  {
+   "number": "25",
+   "title": "Freedom of conscience and free profession, practice and propagation of religion",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-25.md"
+  },
+  {
+   "number": "26",
+   "title": "Freedom to manage religious affairs",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-26.md"
+  },
+  {
+   "number": "27",
+   "title": "Freedom as to payment of taxes for promotion of any particular religion",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-27.md"
+  },
+  {
+   "number": "28",
+   "title": "Freedom as to attendance at religious instruction or religious worship in certain educational institutions",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-28.md"
+  },
+  {
+   "number": "29",
+   "title": "Protection of interests of minorities",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-29.md"
+  },
+  {
+   "number": "30",
+   "title": "Right of minorities to establish and administer educational institutions",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-30.md"
+  },
+  {
+   "number": "31",
+   "title": "Compulsory acquisition of property",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-31.md"
+  },
+  {
+   "number": "31A",
+   "title": "Saving of Laws providing for acquisition of estates, etc.",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-31A.md"
+  },
+  {
+   "number": "31B",
+   "title": "Validation of certain Acts and Regulations",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-31B.md"
+  },
+  {
+   "number": "31C",
+   "title": "Saving of laws giving effect to certain directive principles",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-31C.md"
+  },
+  {
+   "number": "31D",
+   "title": "Saving of laws in respect of anti-national activities",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": true,
+   "amended": true,
+   "path": "articles/article-31D.md"
+  },
+  {
+   "number": "32",
+   "title": "Remedies for enforcement of rights conferred by this Part",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-32.md"
+  },
+  {
+   "number": "32A",
+   "title": "Constitutional validity of State laws not to be considered in proceedings under article 32",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": true,
+   "amended": true,
+   "path": "articles/article-32A.md"
+  },
+  {
+   "number": "33",
+   "title": "Power of Parliament to modify the rights conferred by this Part in their application to Forces, etc.",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-33.md"
+  },
+  {
+   "number": "34",
+   "title": "Restriction on rights conferred by this Part while martial law is in force in any area",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-34.md"
+  },
+  {
+   "number": "35",
+   "title": "Legislation to give effect to the provisions of this Part",
+   "part": "III",
+   "part_title": "Fundamental Rights",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-35.md"
+  },
+  {
+   "number": "36",
+   "title": "Definition",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-36.md"
+  },
+  {
+   "number": "37",
+   "title": "Application of the principles contained in this Part",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-37.md"
+  },
+  {
+   "number": "38",
+   "title": "State to secure a social order for the promotion of welfare of the people",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-38.md"
+  },
+  {
+   "number": "39",
+   "title": "Certain principles of policy to be followed by the State",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-39.md"
+  },
+  {
+   "number": "39A",
+   "title": "Equal justice and free legal aid",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-39A.md"
+  },
+  {
+   "number": "40",
+   "title": "Organisation of village panchayats",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-40.md"
+  },
+  {
+   "number": "41",
+   "title": "Right to work, to education and to public assistance in certain cases",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-41.md"
+  },
+  {
+   "number": "42",
+   "title": "Provision for just and humane conditions of work and maternity relief",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-42.md"
+  },
+  {
+   "number": "43",
+   "title": "Living wage, etc., for workers",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-43.md"
+  },
+  {
+   "number": "43A",
+   "title": "Participation of workers in management of Industries",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-43A.md"
+  },
+  {
+   "number": "43B",
+   "title": "Promotion of co-operative societies",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-43B.md"
+  },
+  {
+   "number": "44",
+   "title": "Uniform civil code for the citizens",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-44.md"
+  },
+  {
+   "number": "45",
+   "title": "Provision for early childhood care and education to children below the age of six years",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-45.md"
+  },
+  {
+   "number": "46",
+   "title": "Promotion of educational and economic interests of Scheduled Castes, Scheduled Tribes and other weaker sections",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-46.md"
+  },
+  {
+   "number": "47",
+   "title": "Duty of the State to raise the level of nutrition and the standard of living and to improve public health",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-47.md"
+  },
+  {
+   "number": "48",
+   "title": "Organisation of agriculture and animal husbandry",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-48.md"
+  },
+  {
+   "number": "48A",
+   "title": "Protection and improvement of environment and safeguarding of forests and wild life",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-48A.md"
+  },
+  {
+   "number": "49",
+   "title": "Protection of monuments and places and objects of national importance",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-49.md"
+  },
+  {
+   "number": "50",
+   "title": "Separation of judiciary from executive",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-50.md"
+  },
+  {
+   "number": "51",
+   "title": "Promotion of international peace and security",
+   "part": "IV",
+   "part_title": "Directive Principles of State Policy",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-51.md"
+  },
+  {
+   "number": "51A",
+   "title": "Fundamental duties",
+   "part": "IVA",
+   "part_title": "Fundamental Duties",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-51A.md"
+  },
+  {
+   "number": "52",
+   "title": "The President of India",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-52.md"
+  },
+  {
+   "number": "53",
+   "title": "Executive power of the Union",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-53.md"
+  },
+  {
+   "number": "54",
+   "title": "Election of President",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-54.md"
+  },
+  {
+   "number": "55",
+   "title": "Manner of election of President",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-55.md"
+  },
+  {
+   "number": "56",
+   "title": "Term of office of President",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-56.md"
+  },
+  {
+   "number": "57",
+   "title": "Eligibility for re-election",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-57.md"
+  },
+  {
+   "number": "58",
+   "title": "Qualifications for election as President",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-58.md"
+  },
+  {
+   "number": "59",
+   "title": "Conditions of President’s office",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-59.md"
+  },
+  {
+   "number": "60",
+   "title": "Oath or affirmation by the President",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-60.md"
+  },
+  {
+   "number": "61",
+   "title": "Procedure for impeachment of the President",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-61.md"
+  },
+  {
+   "number": "62",
+   "title": "Time of holding election to fill vacancy in the office of President and the term of office of person elected to fill casual vacancy",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-62.md"
+  },
+  {
+   "number": "63",
+   "title": "The Vice-President of India",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-63.md"
+  },
+  {
+   "number": "64",
+   "title": "The Vice-President to be ex officio Chairman of the Council of States",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-64.md"
+  },
+  {
+   "number": "65",
+   "title": "The Vice-President to act as President or to discharge his functions during casual vacancies in the office, or during the absence, of President",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-65.md"
+  },
+  {
+   "number": "66",
+   "title": "Election of Vice-President",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-66.md"
+  },
+  {
+   "number": "67",
+   "title": "Term of office of Vice-President",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-67.md"
+  },
+  {
+   "number": "68",
+   "title": "Time of holding election to fill vacancy in the office of Vice-President and the term of office of person elected to fill casual vacancy",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-68.md"
+  },
+  {
+   "number": "69",
+   "title": "Oath or affirmation by the Vice-President",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-69.md"
+  },
+  {
+   "number": "70",
+   "title": "Discharge of President’s functions in other contingencies",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-70.md"
+  },
+  {
+   "number": "71",
+   "title": "Matters relating to, or connected with, the election of a President or Vice-President",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-71.md"
+  },
+  {
+   "number": "72",
+   "title": "Power of President to grant pardons, etc., and to suspend, remit or commute sentences in certain cases",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-72.md"
+  },
+  {
+   "number": "73",
+   "title": "Extent of executive power of the Union",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-73.md"
+  },
+  {
+   "number": "74",
+   "title": "Council of Ministers to aid and advise President",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-74.md"
+  },
+  {
+   "number": "75",
+   "title": "Other provisions as to Ministers",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-75.md"
+  },
+  {
+   "number": "76",
+   "title": "Attorney-General for India",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-76.md"
+  },
+  {
+   "number": "77",
+   "title": "Conduct of business of the Government of India",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-77.md"
+  },
+  {
+   "number": "78",
+   "title": "Duties of Prime Minister as respects the furnishing of information to the President, etc.",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-78.md"
+  },
+  {
+   "number": "79",
+   "title": "Constitution of Parliament",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-79.md"
+  },
+  {
+   "number": "80",
+   "title": "Composition of the Council of States",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-80.md"
+  },
+  {
+   "number": "81",
+   "title": "Composition of the House of the People",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-81.md"
+  },
+  {
+   "number": "82",
+   "title": "Readjustment after each census",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-82.md"
+  },
+  {
+   "number": "83",
+   "title": "Duration of Houses of Parliament",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-83.md"
+  },
+  {
+   "number": "84",
+   "title": "Qualification for membership of Parliament",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-84.md"
+  },
+  {
+   "number": "85",
+   "title": "Sessions of Parliament, prorogation and dissolution",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-85.md"
+  },
+  {
+   "number": "86",
+   "title": "Right of President to address and send messages to Houses",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-86.md"
+  },
+  {
+   "number": "87",
+   "title": "Special address by the President",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-87.md"
+  },
+  {
+   "number": "88",
+   "title": "Rights of Ministers and Attorney-General as respects Houses",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-88.md"
+  },
+  {
+   "number": "89",
+   "title": "The Chairman and Deputy Chairman of the Council of States",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-89.md"
+  },
+  {
+   "number": "90",
+   "title": "Vacation and resignation of, and removal from, the office of Deputy Chairman",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-90.md"
+  },
+  {
+   "number": "91",
+   "title": "Power of the Deputy Chairman or other person to perform the duties of the office of, or to act as, Chairman",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-91.md"
+  },
+  {
+   "number": "92",
+   "title": "The Chairman or the Deputy Chairman not to preside while a resolution for his removal from office is under consideration",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-92.md"
+  },
+  {
+   "number": "93",
+   "title": "The Speaker and Deputy Speaker of the House of the People",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-93.md"
+  },
+  {
+   "number": "94",
+   "title": "Vacation and resignation of, and removal from, the offices of Speaker and Deputy Speaker",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-94.md"
+  },
+  {
+   "number": "95",
+   "title": "Power of the Deputy Speaker or other person to perform the duties of the office of, or to act as, Speaker",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-95.md"
+  },
+  {
+   "number": "96",
+   "title": "The Speaker or the Deputy Speaker not to preside while a resolution for his removal from office is under consideration",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-96.md"
+  },
+  {
+   "number": "97",
+   "title": "Salaries and allowances of the Chairman and Deputy Chairman and the Speaker and Deputy Speaker",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-97.md"
+  },
+  {
+   "number": "98",
+   "title": "Secretariat of Parliament",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-98.md"
+  },
+  {
+   "number": "99",
+   "title": "Oath or affirmation by members",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-99.md"
+  },
+  {
+   "number": "100",
+   "title": "Voting in Houses, power of Houses to act notwithstanding vacancies and quorum",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-100.md"
+  },
+  {
+   "number": "101",
+   "title": "Vacation of seats",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-101.md"
+  },
+  {
+   "number": "102",
+   "title": "Disqualifications for membership",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-102.md"
+  },
+  {
+   "number": "103",
+   "title": "Decision on questions as to disqualifications of members",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-103.md"
+  },
+  {
+   "number": "104",
+   "title": "Penalty for sitting and voting before making oath or affirmation under article 99 or when not qualified or when disqualified. Powers, Privileges and Immunities of Parliament and its Members",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-104.md"
+  },
+  {
+   "number": "105",
+   "title": "Powers, privileges, etc., of the Houses of Parliament and of the members and committees thereof",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-105.md"
+  },
+  {
+   "number": "106",
+   "title": "Salaries and allowances of members",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-106.md"
+  },
+  {
+   "number": "107",
+   "title": "Provisions as to introduction and passing of Bills",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-107.md"
+  },
+  {
+   "number": "108",
+   "title": "Joint sitting of both Houses in certain cases",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-108.md"
+  },
+  {
+   "number": "109",
+   "title": "Special procedure in respect of Money Bills",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-109.md"
+  },
+  {
+   "number": "110",
+   "title": "Definition of “Money Bills”",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-110.md"
+  },
+  {
+   "number": "111",
+   "title": "Assent to Bills",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-111.md"
+  },
+  {
+   "number": "112",
+   "title": "Annual financial statement",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-112.md"
+  },
+  {
+   "number": "113",
+   "title": "Procedure in Parliament with respect to estimates",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-113.md"
+  },
+  {
+   "number": "114",
+   "title": "Appropriation Bills",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-114.md"
+  },
+  {
+   "number": "115",
+   "title": "Supplementary, additional or excess grants",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-115.md"
+  },
+  {
+   "number": "116",
+   "title": "Votes on account, votes of credit and exceptional grants",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-116.md"
+  },
+  {
+   "number": "117",
+   "title": "Special provisions as to financial Bills",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-117.md"
+  },
+  {
+   "number": "118",
+   "title": "Rules of procedure",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-118.md"
+  },
+  {
+   "number": "119",
+   "title": "Regulation by law of procedure in Parliament in relation to financial business",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-119.md"
+  },
+  {
+   "number": "120",
+   "title": "Language to be used in Parliament",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-120.md"
+  },
+  {
+   "number": "121",
+   "title": "Restriction on discussion in Parliament",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-121.md"
+  },
+  {
+   "number": "122",
+   "title": "Courts not to inquire into proceedings of Parliament",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-122.md"
+  },
+  {
+   "number": "123",
+   "title": "Power of President to promulgate Ordinances during recess of Parliament",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-123.md"
+  },
+  {
+   "number": "124",
+   "title": "Establishment and constitution of the Supreme Court",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-124.md"
+  },
+  {
+   "number": "124A",
+   "title": "National Judicial Appointments Commission",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-124A.md"
+  },
+  {
+   "number": "124B",
+   "title": "Functions of Commission",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-124B.md"
+  },
+  {
+   "number": "124C",
+   "title": "Power of Parliament to make law",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-124C.md"
+  },
+  {
+   "number": "125",
+   "title": "Salaries, etc., of Judges",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-125.md"
+  },
+  {
+   "number": "126",
+   "title": "Appointment of acting Chief Justice",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-126.md"
+  },
+  {
+   "number": "127",
+   "title": "Appointment of ad hoc Judges",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-127.md"
+  },
+  {
+   "number": "128",
+   "title": "Attendance of retired Judges at sittings of the Supreme Court",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-128.md"
+  },
+  {
+   "number": "129",
+   "title": "Supreme Court to be a court of record",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-129.md"
+  },
+  {
+   "number": "130",
+   "title": "Seat of Supreme Court",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-130.md"
+  },
+  {
+   "number": "131",
+   "title": "Original jurisdiction of the Supreme Court",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-131.md"
+  },
+  {
+   "number": "131A",
+   "title": "Exclusive jurisdiction of the Supreme Court in regard to questions as to constitutional validity of Central laws",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": true,
+   "amended": true,
+   "path": "articles/article-131A.md"
+  },
+  {
+   "number": "132",
+   "title": "Appellate jurisdiction of the Supreme Court in appeals from High Courts in certain cases",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-132.md"
+  },
+  {
+   "number": "133",
+   "title": "Appellate jurisdiction of the Supreme Court in appeals from High Courts in regard to civil matters",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-133.md"
+  },
+  {
+   "number": "134",
+   "title": "Appellate jurisdiction of the Supreme Court in regard to criminal matters",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-134.md"
+  },
+  {
+   "number": "134A",
+   "title": "Certificate for appeal to the Supreme Court",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-134A.md"
+  },
+  {
+   "number": "135",
+   "title": "Jurisdiction and powers of the Federal Court under existing law to be exercisable by the Supreme Court",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-135.md"
+  },
+  {
+   "number": "136",
+   "title": "Special leave to appeal by the Supreme Court",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-136.md"
+  },
+  {
+   "number": "137",
+   "title": "Review of judgments or orders by the Supreme Court",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-137.md"
+  },
+  {
+   "number": "138",
+   "title": "Enlargement of the jurisdiction of the Supreme Court",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-138.md"
+  },
+  {
+   "number": "139",
+   "title": "Conferment on the Supreme Court of powers to issue certain writs",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-139.md"
+  },
+  {
+   "number": "139A",
+   "title": "Transfer of certain cases",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-139A.md"
+  },
+  {
+   "number": "140",
+   "title": "Ancillary powers of the Supreme Court",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-140.md"
+  },
+  {
+   "number": "141",
+   "title": "Law declared by Supreme Court to be binding on all courts",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-141.md"
+  },
+  {
+   "number": "142",
+   "title": "Enforcement of decrees and orders of the Supreme Court and orders as to discovery, etc.",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-142.md"
+  },
+  {
+   "number": "143",
+   "title": "Power of the President to consult the Supreme Court",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-143.md"
+  },
+  {
+   "number": "144",
+   "title": "Civil and judicial authorities to act in aid of the Supreme Court",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-144.md"
+  },
+  {
+   "number": "144A",
+   "title": "Special provisions as to disposal of questions relating to constitutional validity of laws",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": true,
+   "amended": true,
+   "path": "articles/article-144A.md"
+  },
+  {
+   "number": "145",
+   "title": "Rules of Court, etc.",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-145.md"
+  },
+  {
+   "number": "146",
+   "title": "Officers and servants and the expenses of the Supreme Court",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-146.md"
+  },
+  {
+   "number": "147",
+   "title": "Interpretation",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-147.md"
+  },
+  {
+   "number": "148",
+   "title": "Comptroller and Auditor-General of India",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-148.md"
+  },
+  {
+   "number": "149",
+   "title": "Duties and powers of the Comptroller and Auditor-General",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-149.md"
+  },
+  {
+   "number": "150",
+   "title": "Form of accounts of the Union and of the States",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-150.md"
+  },
+  {
+   "number": "151",
+   "title": "Audit reports",
+   "part": "V",
+   "part_title": "The Union",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-151.md"
+  },
+  {
+   "number": "152",
+   "title": "Definition",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-152.md"
+  },
+  {
+   "number": "153",
+   "title": "Governors of States",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-153.md"
+  },
+  {
+   "number": "154",
+   "title": "Executive power of State",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-154.md"
+  },
+  {
+   "number": "155",
+   "title": "Appointment of Governor",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-155.md"
+  },
+  {
+   "number": "156",
+   "title": "Term of office of Governor",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-156.md"
+  },
+  {
+   "number": "157",
+   "title": "Qualifications for appointment as Governor",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-157.md"
+  },
+  {
+   "number": "158",
+   "title": "Conditions of Governor’s office",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-158.md"
+  },
+  {
+   "number": "159",
+   "title": "Oath or affirmation by the Governor",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-159.md"
+  },
+  {
+   "number": "160",
+   "title": "Discharge of the functions of the Governor in certain contingencies",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-160.md"
+  },
+  {
+   "number": "161",
+   "title": "Power of Governor to grant pardons, etc., and to suspend, remit or commute sentences in certain cases",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-161.md"
+  },
+  {
+   "number": "162",
+   "title": "Extent of executive power of State",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-162.md"
+  },
+  {
+   "number": "163",
+   "title": "Council of Ministers to aid and advise Governor",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-163.md"
+  },
+  {
+   "number": "164",
+   "title": "Other provisions as to Ministers",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-164.md"
+  },
+  {
+   "number": "165",
+   "title": "Advocate-General for the State",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-165.md"
+  },
+  {
+   "number": "166",
+   "title": "Conduct of business of the Government of a State",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-166.md"
+  },
+  {
+   "number": "167",
+   "title": "Duties of Chief Minister as respects the furnishing of information to Governor, etc.",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-167.md"
+  },
+  {
+   "number": "168",
+   "title": "Constitution of Legislatures in States",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-168.md"
+  },
+  {
+   "number": "169",
+   "title": "Abolition or creation of Legislative Councils in States",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-169.md"
+  },
+  {
+   "number": "170",
+   "title": "Composition of the Legislative Assemblies",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-170.md"
+  },
+  {
+   "number": "171",
+   "title": "Composition of the Legislative Councils",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-171.md"
+  },
+  {
+   "number": "172",
+   "title": "Duration of State Legislatures",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-172.md"
+  },
+  {
+   "number": "173",
+   "title": "Qualification for membership of the State Legislature",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-173.md"
+  },
+  {
+   "number": "174",
+   "title": "Sessions of the State Legislature, prorogation and dissolution",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-174.md"
+  },
+  {
+   "number": "175",
+   "title": "Right of Governor to address and send messages to the House or Houses",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-175.md"
+  },
+  {
+   "number": "176",
+   "title": "Special address by the Governor",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-176.md"
+  },
+  {
+   "number": "177",
+   "title": "Rights of Ministers and Advocate-General as respects the Houses",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-177.md"
+  },
+  {
+   "number": "178",
+   "title": "The Speaker and Deputy Speaker of the Legislative Assembly",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-178.md"
+  },
+  {
+   "number": "179",
+   "title": "Vacation and resignation of, and removal from, the offices of Speaker and Deputy Speaker",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-179.md"
+  },
+  {
+   "number": "180",
+   "title": "Power of the Deputy Speaker or other person to perform the duties of the office of, or to act as, Speaker",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-180.md"
+  },
+  {
+   "number": "181",
+   "title": "The Speaker or the Deputy Speaker not to preside while a resolution for his removal from office is under consideration",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-181.md"
+  },
+  {
+   "number": "182",
+   "title": "The Chairman and Deputy Chairman of the Legislative Council",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-182.md"
+  },
+  {
+   "number": "183",
+   "title": "Vacation and resignation of, and removal from, the offices of Chairman and Deputy Chairman",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-183.md"
+  },
+  {
+   "number": "184",
+   "title": "Power of the Deputy Chairman or other person to perform the duties of the office of, or to act as, Chairman",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-184.md"
+  },
+  {
+   "number": "185",
+   "title": "The Chairman or the Deputy Chairman not to preside while a resolution for his removal from office is under consideration",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-185.md"
+  },
+  {
+   "number": "186",
+   "title": "Salaries and allowances of the Speaker and Deputy Speaker and the Chairman and Deputy Chairman",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-186.md"
+  },
+  {
+   "number": "187",
+   "title": "Secretariat of State Legislature",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-187.md"
+  },
+  {
+   "number": "188",
+   "title": "Oath or affirmation by members",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-188.md"
+  },
+  {
+   "number": "189",
+   "title": "Voting in Houses, power of Houses to act notwithstanding vacancies and quorum",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-189.md"
+  },
+  {
+   "number": "190",
+   "title": "Vacation of seats",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-190.md"
+  },
+  {
+   "number": "191",
+   "title": "Disqualifications for membership",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-191.md"
+  },
+  {
+   "number": "192",
+   "title": "Decision on questions as to disqualifications of members",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-192.md"
+  },
+  {
+   "number": "193",
+   "title": "Penalty for sitting and voting before making oath or affirmation under article 188 or when not qualified or when disqualified. Powers, privileges and immunities of State Legislatures and their Members",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-193.md"
+  },
+  {
+   "number": "194",
+   "title": "Powers, privileges, etc., of the Houses of Legislatures and of the members and committees thereof",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-194.md"
+  },
+  {
+   "number": "195",
+   "title": "Salaries and allowances of members",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-195.md"
+  },
+  {
+   "number": "196",
+   "title": "Provisions as to introduction and passing of Bills",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-196.md"
+  },
+  {
+   "number": "197",
+   "title": "Restriction on powers of Legislative Council as to Bills other than Money Bills",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-197.md"
+  },
+  {
+   "number": "198",
+   "title": "Special procedure in respect of Money Bills",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-198.md"
+  },
+  {
+   "number": "199",
+   "title": "Definition of “Money Bills”",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-199.md"
+  },
+  {
+   "number": "200",
+   "title": "Assent to Bills",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-200.md"
+  },
+  {
+   "number": "201",
+   "title": "Bills reserved for consideration",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-201.md"
+  },
+  {
+   "number": "202",
+   "title": "Annual financial statement",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-202.md"
+  },
+  {
+   "number": "203",
+   "title": "Procedure in Legislature with respect to estimates",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-203.md"
+  },
+  {
+   "number": "204",
+   "title": "Appropriation Bills",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-204.md"
+  },
+  {
+   "number": "205",
+   "title": "Supplementary, additional or excess grants",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-205.md"
+  },
+  {
+   "number": "206",
+   "title": "Votes on account, votes of credit and exceptional grants",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-206.md"
+  },
+  {
+   "number": "207",
+   "title": "Special provisions as to financial Bills",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-207.md"
+  },
+  {
+   "number": "208",
+   "title": "Rules of procedure",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-208.md"
+  },
+  {
+   "number": "209",
+   "title": "Regulation by law of procedure in the Legislature of the State in relation to financial business",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-209.md"
+  },
+  {
+   "number": "210",
+   "title": "Language to be used in the Legislature",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-210.md"
+  },
+  {
+   "number": "211",
+   "title": "Restriction on discussion in the Legislature",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-211.md"
+  },
+  {
+   "number": "212",
+   "title": "Courts not to inquire into proceedings of the Legislature",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-212.md"
+  },
+  {
+   "number": "213",
+   "title": "Power of Governor to promulgate Ordinances during recess of Legislature",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-213.md"
+  },
+  {
+   "number": "214",
+   "title": "High Courts for States",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-214.md"
+  },
+  {
+   "number": "215",
+   "title": "High Courts to be courts of record",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-215.md"
+  },
+  {
+   "number": "216",
+   "title": "Constitution of High Courts",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-216.md"
+  },
+  {
+   "number": "217",
+   "title": "Appointment and conditions of the office of a Judge of a High Court. proceedings under article 226",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-217.md"
+  },
+  {
+   "number": "218",
+   "title": "Application of certain provisions relating to Supreme Court to High Courts",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-218.md"
+  },
+  {
+   "number": "219",
+   "title": "Application of certain provisions relating to Supreme Court High Courts. Oath or affirmation by Judges of High Courts",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-219.md"
+  },
+  {
+   "number": "220",
+   "title": "Restriction on practice after being a permanent Judge",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-220.md"
+  },
+  {
+   "number": "221",
+   "title": "Salaries, etc., of Judges",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-221.md"
+  },
+  {
+   "number": "222",
+   "title": "Transfer of a Judge from one High Court to another",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-222.md"
+  },
+  {
+   "number": "223",
+   "title": "Appointment of acting Chief Justice",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-223.md"
+  },
+  {
+   "number": "224",
+   "title": "Appointment of additional and acting Judges",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-224.md"
+  },
+  {
+   "number": "224A",
+   "title": "Appointment of retired Judges at sittings of High Courts",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-224A.md"
+  },
+  {
+   "number": "225",
+   "title": "Jurisdiction of existing High Courts",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-225.md"
+  },
+  {
+   "number": "226",
+   "title": "Power of High Courts to issue certain writs",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-226.md"
+  },
+  {
+   "number": "226A",
+   "title": "Constitutional validity of Central laws not to be considered in",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": true,
+   "amended": true,
+   "path": "articles/article-226A.md"
+  },
+  {
+   "number": "227",
+   "title": "Power of superintendence over all courts by the High Court",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-227.md"
+  },
+  {
+   "number": "228",
+   "title": "Transfer of certain cases to High Court",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-228.md"
+  },
+  {
+   "number": "228A",
+   "title": "Special provisions as to disposal of questions relating to",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": true,
+   "amended": true,
+   "path": "articles/article-228A.md"
+  },
+  {
+   "number": "229",
+   "title": "Officers and servants and the expenses of High Courts",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-229.md"
+  },
+  {
+   "number": "230",
+   "title": "Extension of jurisdiction of High Courts to Union territories",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-230.md"
+  },
+  {
+   "number": "231",
+   "title": "Establishment of a common High Court for two or more States",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-231.md"
+  },
+  {
+   "number": "232",
+   "title": "Articles 230, 231 and 232 substituted by articles 230 and 231",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-232.md"
+  },
+  {
+   "number": "233",
+   "title": "Appointment of district judges",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-233.md"
+  },
+  {
+   "number": "233A",
+   "title": "Validation of appointments of, and judgments, etc., delivered by, certain district judges",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-233A.md"
+  },
+  {
+   "number": "234",
+   "title": "Recruitment of persons other than district judges to the judicial service",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-234.md"
+  },
+  {
+   "number": "235",
+   "title": "Control over subordinate courts",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-235.md"
+  },
+  {
+   "number": "236",
+   "title": "Interpretation",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-236.md"
+  },
+  {
+   "number": "237",
+   "title": "Application of the provisions of this Chapter to certain class or classes of magistrates. THE STATES IN PART B OF THE FIRST SCHEDULE",
+   "part": "VI",
+   "part_title": "The States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-237.md"
+  },
+  {
+   "number": "238",
+   "title": "Omitted",
+   "part": "VII",
+   "part_title": "The States in Part B of the First Schedule",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-238.md"
+  },
+  {
+   "number": "239",
+   "title": "Administration of Union territories",
+   "part": "VIII",
+   "part_title": "The Union Territories",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-239.md"
+  },
+  {
+   "number": "239A",
+   "title": "Creation of local Legislatures or Council of Ministers or both for certain Union territories",
+   "part": "VIII",
+   "part_title": "The Union Territories",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-239A.md"
+  },
+  {
+   "number": "239AA",
+   "title": "Special provisions with respect to Delhi",
+   "part": "VIII",
+   "part_title": "The Union Territories",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-239AA.md"
+  },
+  {
+   "number": "239AB",
+   "title": "Provision in case of failure of constitutional machinery",
+   "part": "VIII",
+   "part_title": "The Union Territories",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-239AB.md"
+  },
+  {
+   "number": "239B",
+   "title": "Power of administrator to promulgate Ordinances during recess of Legislature",
+   "part": "VIII",
+   "part_title": "The Union Territories",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-239B.md"
+  },
+  {
+   "number": "240",
+   "title": "Power of President to make regulations for certain Union territories",
+   "part": "VIII",
+   "part_title": "The Union Territories",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-240.md"
+  },
+  {
+   "number": "241",
+   "title": "High Courts for Union territories",
+   "part": "VIII",
+   "part_title": "The Union Territories",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-241.md"
+  },
+  {
+   "number": "242",
+   "title": "Coorg",
+   "part": "VIII",
+   "part_title": "The Union Territories",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-242.md"
+  },
+  {
+   "number": "243",
+   "title": "Definitions",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243.md"
+  },
+  {
+   "number": "243A",
+   "title": "Gram Sabha",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243A.md"
+  },
+  {
+   "number": "243B",
+   "title": "Constitution of Panchayats",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243B.md"
+  },
+  {
+   "number": "243C",
+   "title": "Composition of Panchayats",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243C.md"
+  },
+  {
+   "number": "243D",
+   "title": "Reservation of seats",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243D.md"
+  },
+  {
+   "number": "243E",
+   "title": "Duration of Panchayats, etc.",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243E.md"
+  },
+  {
+   "number": "243F",
+   "title": "Disqualifications for membership",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243F.md"
+  },
+  {
+   "number": "243G",
+   "title": "Powers, authority and responsibilities of Panchayats",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243G.md"
+  },
+  {
+   "number": "243H",
+   "title": "Powers to impose taxes by, and Funds of, the Panchayats",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243H.md"
+  },
+  {
+   "number": "243J",
+   "title": "Audit of accounts of Panchayats",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243J.md"
+  },
+  {
+   "number": "243K",
+   "title": "Elections to the Panchayats",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243K.md"
+  },
+  {
+   "number": "243L",
+   "title": "Application to Union territories",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243L.md"
+  },
+  {
+   "number": "243M",
+   "title": "Part not to apply to certain areas",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-243M.md"
+  },
+  {
+   "number": "243N",
+   "title": "Continuance of existing laws and Panchayats",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243N.md"
+  },
+  {
+   "number": "243P",
+   "title": "Definitions",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243P.md"
+  },
+  {
+   "number": "243Q",
+   "title": "Constitution of Municipalities",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243Q.md"
+  },
+  {
+   "number": "243R",
+   "title": "Composition of Municipalities",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243R.md"
+  },
+  {
+   "number": "243S",
+   "title": "Constitution and composition of Wards Committees, etc.",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243S.md"
+  },
+  {
+   "number": "243T",
+   "title": "Reservation of seats",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243T.md"
+  },
+  {
+   "number": "243U",
+   "title": "Duration of Municipalities, etc.",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243U.md"
+  },
+  {
+   "number": "243V",
+   "title": "Disqualifications for membership",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243V.md"
+  },
+  {
+   "number": "243W",
+   "title": "Powers, authority and responsibilities of Municipalities, etc.",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243W.md"
+  },
+  {
+   "number": "243X",
+   "title": "Power to impose taxes by, and Funds of, the Municipalities",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243X.md"
+  },
+  {
+   "number": "243Y",
+   "title": "Finance Commission",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243Y.md"
+  },
+  {
+   "number": "243Z",
+   "title": "Audit of accounts of Municipalities",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243Z.md"
+  },
+  {
+   "number": "243ZA",
+   "title": "Elections to the Municipalities",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZA.md"
+  },
+  {
+   "number": "243ZB",
+   "title": "Application to Union territories",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZB.md"
+  },
+  {
+   "number": "243ZC",
+   "title": "Part not to apply to certain areas",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZC.md"
+  },
+  {
+   "number": "243ZD",
+   "title": "Committee for district planning",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZD.md"
+  },
+  {
+   "number": "243ZE",
+   "title": "Committee for Metropolitan planning",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZE.md"
+  },
+  {
+   "number": "243ZF",
+   "title": "Continuance of existing laws and Municipalities",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZF.md"
+  },
+  {
+   "number": "243ZG",
+   "title": "Bar to interference by courts in electoral matters",
+   "part": "IXA",
+   "part_title": "The Municipalities",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZG.md"
+  },
+  {
+   "number": "243ZH",
+   "title": "Definitions",
+   "part": "IXB",
+   "part_title": "The Co-Operative Societies",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZH.md"
+  },
+  {
+   "number": "243ZJ",
+   "title": "Number and term of members of board and its office bearers",
+   "part": "IXB",
+   "part_title": "The Co-Operative Societies",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZJ.md"
+  },
+  {
+   "number": "243ZK",
+   "title": "Election of members of board",
+   "part": "IXB",
+   "part_title": "The Co-Operative Societies",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZK.md"
+  },
+  {
+   "number": "243ZL",
+   "title": "Supersession and suspension of board and interim management",
+   "part": "IXB",
+   "part_title": "The Co-Operative Societies",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZL.md"
+  },
+  {
+   "number": "243ZM",
+   "title": "Audit of accounts of co-operative societies",
+   "part": "IXB",
+   "part_title": "The Co-Operative Societies",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZM.md"
+  },
+  {
+   "number": "243ZN",
+   "title": "Convening of general body meetings",
+   "part": "IXB",
+   "part_title": "The Co-Operative Societies",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZN.md"
+  },
+  {
+   "number": "243ZP",
+   "title": "Returns",
+   "part": "IXB",
+   "part_title": "The Co-Operative Societies",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZP.md"
+  },
+  {
+   "number": "243ZQ",
+   "title": "Offences and penalties",
+   "part": "IXB",
+   "part_title": "The Co-Operative Societies",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZQ.md"
+  },
+  {
+   "number": "243ZR",
+   "title": "Application to multi-State co-operative societies",
+   "part": "IXB",
+   "part_title": "The Co-Operative Societies",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZR.md"
+  },
+  {
+   "number": "243ZS",
+   "title": "Application to Union territories",
+   "part": "IXB",
+   "part_title": "The Co-Operative Societies",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZS.md"
+  },
+  {
+   "number": "243ZT",
+   "title": "Continuance of existing laws",
+   "part": "IXB",
+   "part_title": "The Co-Operative Societies",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZT.md"
+  },
+  {
+   "number": "244",
+   "title": "Administration of Scheduled Areas and Tribal Areas",
+   "part": "X",
+   "part_title": "The Scheduled and Tribal Areas",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-244.md"
+  },
+  {
+   "number": "244A",
+   "title": "Formation of an autonomous State comprising certain tribal areas in Assam and creation of local Legislature or Council of Ministers or both therefor",
+   "part": "X",
+   "part_title": "The Scheduled and Tribal Areas",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-244A.md"
+  },
+  {
+   "number": "245",
+   "title": "Extent of laws made by Parliament and by the Legislatures of States",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-245.md"
+  },
+  {
+   "number": "246",
+   "title": "Subject-matter of laws made by Parliament and by the Legislatures of States",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-246.md"
+  },
+  {
+   "number": "246A",
+   "title": "Special provision with respect to goods and services tax",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-246A.md"
+  },
+  {
+   "number": "247",
+   "title": "Power of Parliament to provide for the establishment of certain additional courts",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-247.md"
+  },
+  {
+   "number": "248",
+   "title": "Residuary powers of legislation",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-248.md"
+  },
+  {
+   "number": "249",
+   "title": "Power of Parliament to legislate with respect to a matter in the State List in the national interest",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-249.md"
+  },
+  {
+   "number": "250",
+   "title": "Power of Parliament to legislate with respect to any matter in the State List if a Proclamation of Emergency is in operation",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-250.md"
+  },
+  {
+   "number": "251",
+   "title": "Inconsistency between laws made by Parliament under articles 249 and 250 and laws made by the Legislatures of States",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-251.md"
+  },
+  {
+   "number": "252",
+   "title": "Power of Parliament to legislate for two or more States by consent and adoption of such legislation by any other State",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-252.md"
+  },
+  {
+   "number": "253",
+   "title": "Legislation for giving effect to international agreements",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-253.md"
+  },
+  {
+   "number": "254",
+   "title": "Inconsistency between laws made by Parliament and laws made by the Legislatures of States",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-254.md"
+  },
+  {
+   "number": "255",
+   "title": "Requirements as to recommendations and previous sanctions to be regarded as matters of procedure only",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-255.md"
+  },
+  {
+   "number": "256",
+   "title": "Obligation of States and the Union",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-256.md"
+  },
+  {
+   "number": "257",
+   "title": "Control of the Union over States in certain cases",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-257.md"
+  },
+  {
+   "number": "257A",
+   "title": "Assistance to States by deployment of armed forces or other forces of the Union",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": true,
+   "amended": true,
+   "path": "articles/article-257A.md"
+  },
+  {
+   "number": "258",
+   "title": "Power of the Union to confer powers, etc., on States in certain cases",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-258.md"
+  },
+  {
+   "number": "258A",
+   "title": "Power of the States to entrust functions to the Union",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-258A.md"
+  },
+  {
+   "number": "259",
+   "title": "Armed Forces in States in Part B of the First Schedule",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-259.md"
+  },
+  {
+   "number": "260",
+   "title": "Jurisdiction of the Union in relation to territories outside India",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-260.md"
+  },
+  {
+   "number": "261",
+   "title": "Public acts, records and judicial proceedings",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-261.md"
+  },
+  {
+   "number": "262",
+   "title": "Adjudication of disputes relating to waters of inter-State rivers or river valleys",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-262.md"
+  },
+  {
+   "number": "263",
+   "title": "Provisions with respect to an inter-State Council",
+   "part": "XI",
+   "part_title": "Relations between the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-263.md"
+  },
+  {
+   "number": "264",
+   "title": "Interpretation",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-264.md"
+  },
+  {
+   "number": "265",
+   "title": "Taxes not to be imposed save by authority of law",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-265.md"
+  },
+  {
+   "number": "266",
+   "title": "Consolidated Funds and public accounts of India and of the States",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-266.md"
+  },
+  {
+   "number": "267",
+   "title": "Contingency Fund. Distribution of Revenues between the Union and the States",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-267.md"
+  },
+  {
+   "number": "268",
+   "title": "Duties levied by the Union but collected and appropriated by the States",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-268.md"
+  },
+  {
+   "number": "268A",
+   "title": "Service tax levied by Union and collected by the Union and the States",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": true,
+   "amended": true,
+   "path": "articles/article-268A.md"
+  },
+  {
+   "number": "269",
+   "title": "Taxes levied and collected by the Union but assigned to the States",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-269.md"
+  },
+  {
+   "number": "269A",
+   "title": "Levy and collection of goods and services tax in course of inter- State trade or commerce",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-269A.md"
+  },
+  {
+   "number": "270",
+   "title": "Taxes levied and distributed between the Union and the States",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-270.md"
+  },
+  {
+   "number": "271",
+   "title": "Surcharge on certain duties and taxes for purposes of the Union",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-271.md"
+  },
+  {
+   "number": "272",
+   "title": "Taxes which are levied and collected by the Union and may be distributed between the Union and the States",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-272.md"
+  },
+  {
+   "number": "273",
+   "title": "Grants in lieu of export duty on jute and jute products",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-273.md"
+  },
+  {
+   "number": "274",
+   "title": "Prior recommendation of President required to Bills affecting taxation in which States are interested",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-274.md"
+  },
+  {
+   "number": "275",
+   "title": "Grants from the Union to certain States",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-275.md"
+  },
+  {
+   "number": "276",
+   "title": "Taxes on professions, trades, callings and employments",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-276.md"
+  },
+  {
+   "number": "277",
+   "title": "Savings",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-277.md"
+  },
+  {
+   "number": "278",
+   "title": "Agreement with States in Part B of the First Schedule with regard to certain financial matters",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-278.md"
+  },
+  {
+   "number": "279",
+   "title": "Calculation of “net proceeds”, etc.",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-279.md"
+  },
+  {
+   "number": "279A",
+   "title": "Goods and Services Tax Council",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-279A.md"
+  },
+  {
+   "number": "280",
+   "title": "Finance Commission",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-280.md"
+  },
+  {
+   "number": "281",
+   "title": "Recommendations of the Finance Commission",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-281.md"
+  },
+  {
+   "number": "282",
+   "title": "Expenditure defrayable by the Union or a State out of its revenues",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-282.md"
+  },
+  {
+   "number": "283",
+   "title": "Custody, etc., of Consolidated Funds, Contingency Funds and moneys credited to the public accounts",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-283.md"
+  },
+  {
+   "number": "284",
+   "title": "Custody of suitors’ deposits and other moneys received by public servants and courts",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-284.md"
+  },
+  {
+   "number": "285",
+   "title": "Exemption of property of the Union from State taxation",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-285.md"
+  },
+  {
+   "number": "286",
+   "title": "Restrictions as to imposition of tax on the sale or purchase of goods",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-286.md"
+  },
+  {
+   "number": "287",
+   "title": "Exemption from taxes on electricity",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-287.md"
+  },
+  {
+   "number": "288",
+   "title": "Exemption from taxation by States in respect of water or electricity in certain cases",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-288.md"
+  },
+  {
+   "number": "289",
+   "title": "Exemption of property and income of a State from Union taxation",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-289.md"
+  },
+  {
+   "number": "290",
+   "title": "Adjustment in respect of certain expenses and pensions",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-290.md"
+  },
+  {
+   "number": "290A",
+   "title": "Annual payment to certain Devaswom Funds",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-290A.md"
+  },
+  {
+   "number": "291",
+   "title": "Privy purse sums of Rulers",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-291.md"
+  },
+  {
+   "number": "292",
+   "title": "Borrowing by the Government of India",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-292.md"
+  },
+  {
+   "number": "293",
+   "title": "Borrowing by States",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-293.md"
+  },
+  {
+   "number": "294",
+   "title": "Succession to property, assets, rights, liabilities and obligations in certain cases",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-294.md"
+  },
+  {
+   "number": "295",
+   "title": "Succession to property, assets, rights, liabilities and obligations in other cases",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-295.md"
+  },
+  {
+   "number": "296",
+   "title": "Property accruing by escheat or lapse or as bona vacantia",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-296.md"
+  },
+  {
+   "number": "297",
+   "title": "Things of value within territorial waters or continental shelf and resources of the exclusive economic zone to vest in the Union",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-297.md"
+  },
+  {
+   "number": "298",
+   "title": "Power to carry on trade, etc.",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-298.md"
+  },
+  {
+   "number": "299",
+   "title": "Contracts",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-299.md"
+  },
+  {
+   "number": "300",
+   "title": "Suits and proceedings",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-300.md"
+  },
+  {
+   "number": "300A",
+   "title": "Persons not to be deprived of property save by authority of law",
+   "part": "XII",
+   "part_title": "Finance, Property, Contracts and Suits",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-300A.md"
+  },
+  {
+   "number": "301",
+   "title": "Freedom of trade, commerce and intercourse",
+   "part": "XIII",
+   "part_title": "Trade, Commerce and Intercourse within the Territory of India",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-301.md"
+  },
+  {
+   "number": "302",
+   "title": "Power of Parliament to impose restrictions on trade, commerce",
+   "part": "XIII",
+   "part_title": "Trade, Commerce and Intercourse within the Territory of India",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-302.md"
+  },
+  {
+   "number": "303",
+   "title": "and intercourse. Restrictions on the legislative powers of the Union and of the States with regard to trade and commerce",
+   "part": "XIII",
+   "part_title": "Trade, Commerce and Intercourse within the Territory of India",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-303.md"
+  },
+  {
+   "number": "304",
+   "title": "Restrictions on trade, commerce and intercourse among States",
+   "part": "XIII",
+   "part_title": "Trade, Commerce and Intercourse within the Territory of India",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-304.md"
+  },
+  {
+   "number": "305",
+   "title": "Saving of existing laws and laws providing for State monopolies",
+   "part": "XIII",
+   "part_title": "Trade, Commerce and Intercourse within the Territory of India",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-305.md"
+  },
+  {
+   "number": "306",
+   "title": "Power of certain States in Part B of the First Schedule to impose restrictions on trade and commerce",
+   "part": "XIII",
+   "part_title": "Trade, Commerce and Intercourse within the Territory of India",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-306.md"
+  },
+  {
+   "number": "307",
+   "title": "Appointment of authority for carrying out the purposes of articles 301 to 304",
+   "part": "XIII",
+   "part_title": "Trade, Commerce and Intercourse within the Territory of India",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-307.md"
+  },
+  {
+   "number": "308",
+   "title": "Interpretation",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-308.md"
+  },
+  {
+   "number": "309",
+   "title": "Recruitment and conditions of service of persons serving the Union or a State",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-309.md"
+  },
+  {
+   "number": "310",
+   "title": "Tenure of office of persons serving the Union or a State",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-310.md"
+  },
+  {
+   "number": "311",
+   "title": "Dismissal, removal or reduction in rank of persons employed in civil capacities under the Union or a State",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-311.md"
+  },
+  {
+   "number": "312",
+   "title": "All-India services",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-312.md"
+  },
+  {
+   "number": "312A",
+   "title": "Power of Parliament to vary or revoke conditions of service of officers of certain services",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-312A.md"
+  },
+  {
+   "number": "313",
+   "title": "Transitional provisions",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-313.md"
+  },
+  {
+   "number": "314",
+   "title": "Provision for protection of existing officers of certain services",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-314.md"
+  },
+  {
+   "number": "315",
+   "title": "Public Service Commissions for the Union and for the States",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-315.md"
+  },
+  {
+   "number": "316",
+   "title": "Appointment and term of office of members",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-316.md"
+  },
+  {
+   "number": "317",
+   "title": "Removal and suspension of a member of a Public Service Commission",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-317.md"
+  },
+  {
+   "number": "318",
+   "title": "Power to make regulations as to conditions of service of members and staff of the Commission",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-318.md"
+  },
+  {
+   "number": "319",
+   "title": "Prohibition as to the holding of offices by members of Commission on ceasing to be such members",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-319.md"
+  },
+  {
+   "number": "320",
+   "title": "Functions of Public Service Commissions",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-320.md"
+  },
+  {
+   "number": "321",
+   "title": "Power to extend functions of Public Service Commissions",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-321.md"
+  },
+  {
+   "number": "322",
+   "title": "Expenses of Public Service Commissions",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-322.md"
+  },
+  {
+   "number": "323",
+   "title": "Reports of Public Service Commissions",
+   "part": "XIV",
+   "part_title": "Services under the Union and the States",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-323.md"
+  },
+  {
+   "number": "323A",
+   "title": "Administrative tribunals",
+   "part": "XIVA",
+   "part_title": "Tribunals",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-323A.md"
+  },
+  {
+   "number": "323B",
+   "title": "Tribunals for other matters",
+   "part": "XIVA",
+   "part_title": "Tribunals",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-323B.md"
+  },
+  {
+   "number": "324",
+   "title": "Superintendence, direction and control of elections to be vested in an Election Commission",
+   "part": "XV",
+   "part_title": "Elections",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-324.md"
+  },
+  {
+   "number": "325",
+   "title": "No person to be ineligible for inclusion in, or to claim to be included in a special, electoral roll on grounds of religion, race, caste or sex",
+   "part": "XV",
+   "part_title": "Elections",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-325.md"
+  },
+  {
+   "number": "326",
+   "title": "Elections to the House of the People and to the Legislative Assemblies of States to be on the basis of adult suffrage",
+   "part": "XV",
+   "part_title": "Elections",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-326.md"
+  },
+  {
+   "number": "327",
+   "title": "Power of Parliament to make provision with respect to elections to Legislatures",
+   "part": "XV",
+   "part_title": "Elections",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-327.md"
+  },
+  {
+   "number": "328",
+   "title": "Power of Legislature of a State to make provision with respect to elections to such Legislature",
+   "part": "XV",
+   "part_title": "Elections",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-328.md"
+  },
+  {
+   "number": "329",
+   "title": "Bar to interference by courts in electoral matters",
+   "part": "XV",
+   "part_title": "Elections",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-329.md"
+  },
+  {
+   "number": "329A",
+   "title": "Special provision as to elections to Parliament in the case of Prime Minister and Speaker",
+   "part": "XV",
+   "part_title": "Elections",
+   "omitted": true,
+   "amended": true,
+   "path": "articles/article-329A.md"
+  },
+  {
+   "number": "330",
+   "title": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the House of the People",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-330.md"
+  },
+  {
+   "number": "330A",
+   "title": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the House of the People. Reservation of seats for women in the House of the People",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-330A.md"
+  },
+  {
+   "number": "331",
+   "title": "Representation of the Anglo-Indian community in the House of the People",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-331.md"
+  },
+  {
+   "number": "332",
+   "title": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the Legislative Assemblies of the States",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-332.md"
+  },
+  {
+   "number": "332A",
+   "title": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the Legislative Assemblies of the States. Reservation of seats for women in the Legislative Assemblies of the States",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-332A.md"
+  },
+  {
+   "number": "333",
+   "title": "Representation of the Anglo-Indian community in the Legislative Assemblies of the States",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-333.md"
+  },
+  {
+   "number": "334",
+   "title": "^378][Reservation of seats and special representation to cease after certain period",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-334.md"
+  },
+  {
+   "number": "334A",
+   "title": "Reservation of seats and special representation to cease after certain period. Reservation of seats for women take effect",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-334A.md"
+  },
+  {
+   "number": "335",
+   "title": "Claims of Scheduled Castes and Scheduled Tribes to services and posts",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-335.md"
+  },
+  {
+   "number": "336",
+   "title": "Special provision for Anglo-Indian community in certain services",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-336.md"
+  },
+  {
+   "number": "337",
+   "title": "Special provision with respect to educational grants for the benefit of Anglo-Indian Community",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-337.md"
+  },
+  {
+   "number": "338",
+   "title": "National Commission for Scheduled Castes",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-338.md"
+  },
+  {
+   "number": "338A",
+   "title": "National Commission for Scheduled Tribes",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-338A.md"
+  },
+  {
+   "number": "338B",
+   "title": "National Commission for Backward Classes",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-338B.md"
+  },
+  {
+   "number": "339",
+   "title": "Control of the Union over the administration of Scheduled Areas and the welfare of Scheduled Tribes",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-339.md"
+  },
+  {
+   "number": "340",
+   "title": "Appointment of a Commission to investigate the conditions of backward classes",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-340.md"
+  },
+  {
+   "number": "341",
+   "title": "Scheduled Castes",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-341.md"
+  },
+  {
+   "number": "342",
+   "title": "Scheduled Tribes",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-342.md"
+  },
+  {
+   "number": "342A",
+   "title": "Socially and educationally backward classes",
+   "part": "XVI",
+   "part_title": "Special Provisions relating to Certain Classes",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-342A.md"
+  },
+  {
+   "number": "343",
+   "title": "Official language of the Union",
+   "part": "XVII",
+   "part_title": "Official Language",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-343.md"
+  },
+  {
+   "number": "344",
+   "title": "Commission and Committee of Parliament on official language",
+   "part": "XVII",
+   "part_title": "Official Language",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-344.md"
+  },
+  {
+   "number": "345",
+   "title": "Official language or languages of a State",
+   "part": "XVII",
+   "part_title": "Official Language",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-345.md"
+  },
+  {
+   "number": "346",
+   "title": "Official language for communication between one State and another or between a State and the Union",
+   "part": "XVII",
+   "part_title": "Official Language",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-346.md"
+  },
+  {
+   "number": "347",
+   "title": "Special provision relating to language spoken by a section of the population of a State",
+   "part": "XVII",
+   "part_title": "Official Language",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-347.md"
+  },
+  {
+   "number": "348",
+   "title": "Language to be used in the Supreme Court and in the High Courts and for Acts, Bills, etc.",
+   "part": "XVII",
+   "part_title": "Official Language",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-348.md"
+  },
+  {
+   "number": "349",
+   "title": "Special procedure for enactment of certain laws relating to language",
+   "part": "XVII",
+   "part_title": "Official Language",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-349.md"
+  },
+  {
+   "number": "350",
+   "title": "Language to be used in representations for redress of grievances",
+   "part": "XVII",
+   "part_title": "Official Language",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-350.md"
+  },
+  {
+   "number": "350A",
+   "title": "Facilities for instruction in mother-tongue at primary stage",
+   "part": "XVII",
+   "part_title": "Official Language",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-350A.md"
+  },
+  {
+   "number": "350B",
+   "title": "Special Officer for linguistic minorities",
+   "part": "XVII",
+   "part_title": "Official Language",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-350B.md"
+  },
+  {
+   "number": "351",
+   "title": "Directive for development of the Hindi language",
+   "part": "XVII",
+   "part_title": "Official Language",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-351.md"
+  },
+  {
+   "number": "352",
+   "title": "Proclamation of Emergency",
+   "part": "XVIII",
+   "part_title": "Emergency Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-352.md"
+  },
+  {
+   "number": "353",
+   "title": "Effect of Proclamation of Emergency",
+   "part": "XVIII",
+   "part_title": "Emergency Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-353.md"
+  },
+  {
+   "number": "354",
+   "title": "Application of provisions relating to distribution of revenues while a Proclamation of Emergency is in operation",
+   "part": "XVIII",
+   "part_title": "Emergency Provisions",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-354.md"
+  },
+  {
+   "number": "355",
+   "title": "Duty of the Union to protect States against external aggression and internal disturbance",
+   "part": "XVIII",
+   "part_title": "Emergency Provisions",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-355.md"
+  },
+  {
+   "number": "356",
+   "title": "Provisions in case of failure of constitutional machinery in States",
+   "part": "XVIII",
+   "part_title": "Emergency Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-356.md"
+  },
+  {
+   "number": "357",
+   "title": "Exercise of legislative powers under Proclamation issued under article 356",
+   "part": "XVIII",
+   "part_title": "Emergency Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-357.md"
+  },
+  {
+   "number": "358",
+   "title": "Suspension of provisions of article 19 during emergencies",
+   "part": "XVIII",
+   "part_title": "Emergency Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-358.md"
+  },
+  {
+   "number": "359",
+   "title": "Suspension of the enforcement of the rights conferred by Part III during emergencies",
+   "part": "XVIII",
+   "part_title": "Emergency Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-359.md"
+  },
+  {
+   "number": "359A",
+   "title": "Application of this Part to the State of Punjab",
+   "part": "XVIII",
+   "part_title": "Emergency Provisions",
+   "omitted": true,
+   "amended": true,
+   "path": "articles/article-359A.md"
+  },
+  {
+   "number": "360",
+   "title": "Provisions as to financial emergency",
+   "part": "XVIII",
+   "part_title": "Emergency Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-360.md"
+  },
+  {
+   "number": "361",
+   "title": "Protection of President and Governors and Rajpramukhs",
+   "part": "XIX",
+   "part_title": "Miscellaneous",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-361.md"
+  },
+  {
+   "number": "361A",
+   "title": "Protection of publication of proceedings of Parliament and State Legislatures",
+   "part": "XIX",
+   "part_title": "Miscellaneous",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-361A.md"
+  },
+  {
+   "number": "361B",
+   "title": "Disqualification for appointment on remunerative political post",
+   "part": "XIX",
+   "part_title": "Miscellaneous",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-361B.md"
+  },
+  {
+   "number": "362",
+   "title": "Rights and privileges of Rulers of Indian States",
+   "part": "XIX",
+   "part_title": "Miscellaneous",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-362.md"
+  },
+  {
+   "number": "363",
+   "title": "Bar to interference by courts in disputes arising out of certain treaties, agreements, etc.",
+   "part": "XIX",
+   "part_title": "Miscellaneous",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-363.md"
+  },
+  {
+   "number": "363A",
+   "title": "Recognition granted to Rulers of Indian States to cease and privy purses to be abolished",
+   "part": "XIX",
+   "part_title": "Miscellaneous",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-363A.md"
+  },
+  {
+   "number": "364",
+   "title": "Special provisions as to major ports and aerodromes",
+   "part": "XIX",
+   "part_title": "Miscellaneous",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-364.md"
+  },
+  {
+   "number": "365",
+   "title": "Effect of failure to comply with, or to give effect to, directions given by the Union",
+   "part": "XIX",
+   "part_title": "Miscellaneous",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-365.md"
+  },
+  {
+   "number": "366",
+   "title": "Definitions",
+   "part": "XIX",
+   "part_title": "Miscellaneous",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-366.md"
+  },
+  {
+   "number": "367",
+   "title": "Interpretation",
+   "part": "XIX",
+   "part_title": "Miscellaneous",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-367.md"
+  },
+  {
+   "number": "368",
+   "title": "Power of Parliament to amend the Constitution and procedure therefor",
+   "part": "XX",
+   "part_title": "Amendment of the Constitution",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-368.md"
+  },
+  {
+   "number": "369",
+   "title": "Temporary power to Parliament to make laws with respect to certain matters in the State List as if they were matters in the Concurrent List",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-369.md"
+  },
+  {
+   "number": "370",
+   "title": "Temporary provisions with respect to the State of Jammu and Kashmir",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-370.md"
+  },
+  {
+   "number": "371",
+   "title": "Special provision with respect to the States of Maharashtra and Gujarat",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-371.md"
+  },
+  {
+   "number": "371A",
+   "title": "Special provision with respect to the State of Nagaland",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-371A.md"
+  },
+  {
+   "number": "371B",
+   "title": ". Special provision with respect to the State of Assam",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-371B.md"
+  },
+  {
+   "number": "371C",
+   "title": "Special provision with respect to the State of Manipur",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-371C.md"
+  },
+  {
+   "number": "371D",
+   "title": "Special provisions with respect to the State of Andhra Pradesh or the State of Telangana",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-371D.md"
+  },
+  {
+   "number": "371E",
+   "title": "Establishment of Central University in Andhra Pradesh",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-371E.md"
+  },
+  {
+   "number": "371F",
+   "title": "Special provisions with respect to the State of Sikkim",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-371F.md"
+  },
+  {
+   "number": "371G",
+   "title": "Special provision with respect to the State of Mizoram",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-371G.md"
+  },
+  {
+   "number": "371H",
+   "title": "Special provision with respect to the State of Arunachal Pradesh",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-371H.md"
+  },
+  {
+   "number": "371J",
+   "title": "Special provisions with respect to the State of Karnataka",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-371J.md"
+  },
+  {
+   "number": "372",
+   "title": "Continuance in force of existing laws and their adaptation",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-372.md"
+  },
+  {
+   "number": "372A",
+   "title": "Power of the President to adapt laws",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-372A.md"
+  },
+  {
+   "number": "373",
+   "title": "Power of President to make order in respect of persons under preventive detention in certain cases",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-373.md"
+  },
+  {
+   "number": "374",
+   "title": "Provisions as to Judges of the Federal Court and proceedings pending in the Federal Court or before His Majesty in Council",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-374.md"
+  },
+  {
+   "number": "375",
+   "title": "Courts, authorities and officers to continue to function subject to the provisions of the Constitution",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-375.md"
+  },
+  {
+   "number": "376",
+   "title": "Provisions as to Judges of High Courts",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-376.md"
+  },
+  {
+   "number": "377",
+   "title": "Provisions as to Comptroller and Auditor-General of India",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-377.md"
+  },
+  {
+   "number": "378",
+   "title": "Provisions as to Public Service Commissions",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-378.md"
+  },
+  {
+   "number": "378A",
+   "title": "Special provision as to duration of Andhra Pradesh Legislative Assembly",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-378A.md"
+  },
+  {
+   "number": "379",
+   "title": "Provisions as to provisional Parliament and the Speaker and Deputy Speaker thereof",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-379.md"
+  },
+  {
+   "number": "380",
+   "title": "Provision as to President",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-380.md"
+  },
+  {
+   "number": "381",
+   "title": "Council of Ministers of the President",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-381.md"
+  },
+  {
+   "number": "382",
+   "title": "Provisions as to provisional Legislatures for States in Part A of the First Schedule",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-382.md"
+  },
+  {
+   "number": "383",
+   "title": "Provision as to Governors of Provinces",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-383.md"
+  },
+  {
+   "number": "384",
+   "title": "Council of Ministers of the Governors",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-384.md"
+  },
+  {
+   "number": "385",
+   "title": "Provision as to provisional Legislatures in States in Part B of the First Schedule",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-385.md"
+  },
+  {
+   "number": "386",
+   "title": "Council of Ministers for States in Part B of the First Schedule",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-386.md"
+  },
+  {
+   "number": "387",
+   "title": "Special provision as to determination of population for the purposes of certain elections",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-387.md"
+  },
+  {
+   "number": "388",
+   "title": "Provisions as to the filling of casual vacancies in the provisional Parliament and provisional Legislatures of the States",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-388.md"
+  },
+  {
+   "number": "389",
+   "title": "Provision as to Bills pending in the Dominion Legislatures and in the Legislatures of Provinces and Indian States",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-389.md"
+  },
+  {
+   "number": "390",
+   "title": "Money received or raised or expenditure incurred between the commencement of the Constitution and the 31st day of March, 1950",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-390.md"
+  },
+  {
+   "number": "391",
+   "title": "Power of the President to amend the First and Fourth Schedules in certain contingencies",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": true,
+   "amended": false,
+   "path": "articles/article-391.md"
+  },
+  {
+   "number": "392",
+   "title": "Power of the President to remove difficulties",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-392.md"
+  },
+  {
+   "number": "393",
+   "title": "Short title",
+   "part": "XXII",
+   "part_title": "Short Title, Commencement, Authoritative Text in Hindi and Repeals",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-393.md"
+  },
+  {
+   "number": "394",
+   "title": "Commencement",
+   "part": "XXII",
+   "part_title": "Short Title, Commencement, Authoritative Text in Hindi and Repeals",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-394.md"
+  },
+  {
+   "number": "394A",
+   "title": "Authoritative text in the Hindi language",
+   "part": "XXII",
+   "part_title": "Short Title, Commencement, Authoritative Text in Hindi and Repeals",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-394A.md"
+  },
+  {
+   "number": "395",
+   "title": "Repeals",
+   "part": "XXII",
+   "part_title": "Short Title, Commencement, Authoritative Text in Hindi and Repeals",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-395.md"
+  }
+ ],
+ "schedules": [
+  {
+   "number": 1,
+   "name": "First Schedule",
+   "path": "schedules/schedule-01.md"
+  },
+  {
+   "number": 2,
+   "name": "Second Schedule",
+   "path": "schedules/schedule-02.md"
+  },
+  {
+   "number": 3,
+   "name": "Third Schedule",
+   "path": "schedules/schedule-03.md"
+  },
+  {
+   "number": 4,
+   "name": "Fourth Schedule",
+   "path": "schedules/schedule-04.md"
+  },
+  {
+   "number": 5,
+   "name": "Fifth Schedule",
+   "path": "schedules/schedule-05.md"
+  },
+  {
+   "number": 6,
+   "name": "Sixth Schedule",
+   "path": "schedules/schedule-06.md"
+  },
+  {
+   "number": 7,
+   "name": "Seventh Schedule",
+   "path": "schedules/schedule-07.md"
+  },
+  {
+   "number": 8,
+   "name": "Eighth Schedule",
+   "path": "schedules/schedule-08.md"
+  },
+  {
+   "number": 9,
+   "name": "Ninth Schedule",
+   "path": "schedules/schedule-09.md"
+  },
+  {
+   "number": 10,
+   "name": "Tenth Schedule",
+   "path": "schedules/schedule-10.md"
+  },
+  {
+   "number": 11,
+   "name": "Eleventh Schedule",
+   "path": "schedules/schedule-11.md"
+  },
+  {
+   "number": 12,
+   "name": "Twelfth Schedule",
+   "path": "schedules/schedule-12.md"
+  }
+ ]
+}

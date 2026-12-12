@@ -1,0 +1,30 @@
+# Constitution of India (machine-readable)
+
+> The full Constitution of India as clean Markdown (one file per Article) and JSON, built from the Legislative Department's official 2026 English edition and checked against it. Text as on 10 September 2026, up to the 106th Amendment. Unofficial copy; check the official PDF for legal use.
+
+Fetch one Article directly: https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/articles/article-{NUMBER}.md (e.g. article-21.md, article-21A.md). Read AGENTS.md for how to quote and cite it.
+
+## Text
+
+- [Preamble](https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/preamble.md)
+- [Article 14: Equality before law](https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/articles/article-14.md)
+- [Article 19: Protection of certain rights regarding freedom of speech, etc.](https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/articles/article-19.md)
+- [Article 21: Protection of life and personal liberty](https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/articles/article-21.md)
+- [Article 32: Remedies for enforcement of rights conferred by this Part](https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/articles/article-32.md)
+- [Article 368: Power of Parliament to amend the Constitution and procedure therefor](https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/articles/article-368.md)
+- [Seventh Schedule (Union, State and Concurrent Lists)](https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/schedules/schedule-07.md)
+
+## Data
+
+- [index.json: number, title, Part and file path of every Article and Schedule](https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/data/index.json)
+- [constitution.json: the whole Constitution in one file](https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/data/constitution.json)
+
+## Guides
+
+- [AGENTS.md: how AI agents should fetch, quote and cite this text](https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/AGENTS.md)
+- [README: format, checks and known limits](https://github.com/raksidehigh/constitution-of-india#readme)
+
+## Related
+
+- [The Republic Archive: the history behind the text, all 106 amendments, landmark judgments, every fact cited](https://www.therepublicarchive.com)
+- [Official text (Legislative Department, Government of India)](https://legislative.gov.in/constitution-of-india/)

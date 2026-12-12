@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below. For legal purposes, rely on the official text published by the Legislative Department, Government of India."
+title: "Constitution of India: clean, machine-readable text"
+type: dataset
+authors:
+  - given-names: Rakshit
+    family-names: Jain
+repository-code: "https://github.com/raksidehigh/constitution-of-india"
+url: "https://www.therepublicarchive.com/constitution"
+abstract: "The full Constitution of India (Preamble, 501 Articles, 12 Schedules) as Markdown and JSON, built from the Legislative Department's official 2026 English edition, as on 10 September 2026 (up to the 106th Amendment)."
+keywords:
+  - Constitution of India
+  - Indian constitution
+  - India
+  - law
+  - legal dataset
+  - open data
+date-released: 2026-12-11
