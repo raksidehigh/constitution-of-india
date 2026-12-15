@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "The Constitution of India",
-    "as_on": "10 September 2026",
-    "amendments_included_up_to": "The Constitution (One Hundred and Sixth Amendment) Act, 2023",
+    "as_on": "12 December 2026",
+    "amendments_included_up_to": "The Constitution (One Hundred and Seventh Amendment) Act, 2026",
     "also_includes": [
       "The Kerala (Alteration of Name) Act, 2026 (18 of 2026)"
     ],
@@ -14,8 +14,26 @@
       "articles_omitted": 35,
       "schedules": 12,
       "appendices": 3,
-      "footnotes": 779
-    }
+      "footnotes": 783
+    },
+    "updates": [
+      {
+        "act": "The Constitution (One Hundred and Seventh Amendment) Act, 2026",
+        "assent": "2026-12-12",
+        "in_force": "2026-12-12",
+        "source": "Gazette of India, Extraordinary, Part II, Section 1, No. 53, 12 December 2026",
+        "articles_changed": [
+          "54",
+          "55",
+          "81",
+          "82",
+          "170",
+          "330",
+          "332",
+          "334A"
+        ]
+      }
+    ]
   },
   "preamble": "WE, THE PEOPLE OF INDIA, having solemnly resolved to constitute India into a [^1][SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC] and to secure to all its citizens:\nJUSTICE, social, economic and political;\nLIBERTY of thought, expression, belief, faith and worship;\nEQUALITY of status and of opportunity; and to promote among them all FRATERNITY assuring the dignity of the individual and the [^2][unity and integrity of the Nation];\nIN OUR CONSTITUENT ASSEMBLY this twenty-sixth day of November, 1949, do HEREBY ADOPT, ENACT AND GIVE TO OURSELVES THIS CONSTITUTION.",
   "preamble_footnotes": [
@@ -1284,15 +1302,11 @@
       "heading": "The President and Vice-President",
       "page": 57,
       "omitted": false,
-      "text": "The President shall be elected by the members of an electoral college consisting of—\n(a) the elected members of both Houses of Parliament; and\n(b) the elected members of the Legislative Assemblies of the States.\n[^61][Explanation.—In this article and in article 55, “State” includes the National Capital Territory of Delhi and the Union territory of [^62]Puducherry.]",
+      "text": "The President shall be elected by the members of an electoral college consisting of—\n(a) the elected members of both Houses of Parliament; and\n(b) the elected members of the Legislative Assemblies of the States.\n[^781][Explanation.—In this article and in article 55, “State” includes the Union territory of Jammu and Kashmir, the National Capital Territory of Delhi and the Union territory of Puducherry.]",
       "footnotes": [
         {
-          "id": 61,
-          "text": "Ins. by the Constitution (Seventieth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1995)."
-        },
-        {
-          "id": 62,
-          "text": "Now Puducherry vide the Pondicherry (Alteration of Name) Act, 2006 (44 of 2006), s. 3 (w.e.f. 1-10-2006)."
+          "id": 781,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 2, for the Explanation (w.e.f. 12-12-2026)."
         }
       ],
       "source_first_line": "54. Election of President.—The President shall be elected by the members of an electoral college consisting of—"
@@ -1305,15 +1319,15 @@
       "heading": "The President and Vice-President",
       "page": 57,
       "omitted": false,
-      "text": "(1) As far as practicable, there shall be uniformity in the scale of representation of the different States at the election of the President.\n(2) For the purpose of securing such uniformity among the States inter se as well as parity between the States as a whole and the Union, the number of votes which each elected member of Parliament and of the Legislative Assembly of each State is entitled to cast at such election shall be determined in the following manner:—\n(a) every elected member of the Legislative Assembly of a State shall have as many votes as there are multiples of one thousand in the quotient obtained by dividing the population of the State by the total number of the elected members of the Assembly;\n(b) if, after taking the said multiples of one thousand, the remainder is not less than five hundred, then the vote of each member referred to in sub-clause (a) shall be further increased by one;\n(c) each elected member of either House of Parliament shall have such number of votes as may be obtained by dividing the total number of votes assigned to the members of the Legislative Assemblies of the States under sub-clauses (a) and (b) by the total number of the elected members of both Houses of Parliament, fractions exceeding one-half being counted as one and other fractions being disregarded.\n(3) The election of the President shall be held in accordance with the system of proportional representation by means of the single transferable vote and the voting at such election shall be by secret ballot.\n[^63][Explanation.—In this article, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:\nProvided that the reference in this Explanation to the last preceding census of which the relevant figures have been published shall, until the relevant figures for the first census taken after the year [^64][2026] have been published, be construed as a reference to the 1971 census.]",
+      "text": "(1) As far as practicable, there shall be uniformity in the scale of representation of the different States at the election of the President.\n(2) For the purpose of securing such uniformity among the States inter se as well as parity between the States as a whole and the Union, the number of votes which each elected member of Parliament and of the Legislative Assembly of each State is entitled to cast at such election shall be determined in the following manner:—\n(a) every elected member of the Legislative Assembly of a State shall have as many votes as there are multiples of one thousand in the quotient obtained by dividing the population of the State by the total number of the elected members of the Assembly;\n(b) if, after taking the said multiples of one thousand, the remainder is not less than five hundred, then the vote of each member referred to in sub-clause (a) shall be further increased by one;\n(c) each elected member of either House of Parliament shall have such number of votes as may be obtained by dividing the total number of votes assigned to the members of the Legislative Assemblies of the States under sub-clauses (a) and (b) by the total number of the elected members of both Houses of Parliament, fractions exceeding one-half being counted as one and other fractions being disregarded.\n(3) The election of the President shall be held in accordance with the system of proportional representation by means of the single transferable vote and the voting at such election shall be by secret ballot.\n[^63][Explanation.—In this article, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:\nProvided that the reference in this Explanation to the last preceding census of which the relevant figures have been published shall, [^782][until the year 2051], be construed as a reference to the 1971 census.]",
       "footnotes": [
         {
           "id": 63,
           "text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 12, for the Explanation (w.e.f. 3-1-1977)."
         },
         {
-          "id": 64,
-          "text": "Subs. by the Constitution (Eighty-fourth Amendment) Act, 2001, s. 2, for “2000” (w.e.f. 21-2-2002)."
+          "id": 782,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 3, for “until the relevant figures for the first census taken after the year 2026 have been published” (w.e.f. 12-12-2026)."
         }
       ],
       "source_first_line": "55. Manner of election of President.—(1) As far as practicable, there shall be uniformity in the scale of representation of the different States at the election of the President."
@@ -1699,7 +1713,7 @@
       "heading": "General",
       "page": 68,
       "omitted": false,
-      "text": "(1) [^82][Subject to the provisions of article 331 [^83]***], the House of the People shall consist of—\n(a) not more than [^84][five hundred and thirty members] chosen by direct election from territorial constituencies in the States; and\n(b) not more than [^85][twenty members] to represent the Union territories, chosen in such manner as Parliament may by law provide.\n(2) For the purposes of sub-clause (a) of clause (1),—\n(a) there shall be allotted to each State a number of seats in the House of the People in such manner that the ratio between that number and the population of the State is, so far as practicable, the same for all States;\nand\n(b) each State shall be divided into territorial constituencies in such manner that the ratio between the population of each constituency and the number of seats allotted to it is, so far as practicable, the same throughout the State:\n[^86][Provided that the provisions of sub-clause (a) of this clause shall not be applicable for the purpose of allotment of seats in the House of the People to any State so long as the population of that State does not exceed six millions.]\n(3) In this article, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:\n[^87][Provided that the reference in this clause to the last preceding census of which the relevant figures have been published shall, until the relevant figures for the first census taken after the year [^88][2026] have been published, [^89][be construed,—\n(i) for the purposes of sub-clause (a) of clause (2) and the proviso to that clause, as a reference to the 1971 census; and\n(ii) for the purposes of sub-clause (b) of clause (2) as a reference to the [^90][2001] census.]]",
+      "text": "(1) [^82][Subject to the provisions of article 331 [^83]***], the House of the People shall consist of—\n(a) not more than [^84][[^783][eight hundred and fifteen] members] chosen by direct election from territorial constituencies in the States; and\n(b) not more than [^85][[^784][thirty-five] members] to represent the Union territories, chosen in such manner as Parliament may by law provide.\n(2) For the purposes of sub-clause (a) of clause (1),—\n(a) there shall be allotted to each State a number of seats in the House of the People in such manner that the ratio between that number and the population of the State is, so far as practicable, the same for all States;\nand\n(b) each State shall be divided into territorial constituencies in such manner that the ratio between the population of each constituency and the number of seats allotted to it is, so far as practicable, the same throughout the State:\n[^86][Provided that the provisions of sub-clause (a) of this clause shall not be applicable for the purpose of allotment of seats in the House of the People to any State so long as the population of that State does not exceed six millions.]\n(3) In this article, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:\n[^87][Provided that the reference in this clause to the last preceding census of which the relevant figures have been published shall, [^785][until the year 2051], [^89][be construed,—\n(i) for the purposes of sub-clause (a) of clause (2) and the proviso to that clause, as a reference to the 1971 census; and\n(ii) for the purposes of sub-clause (b) of clause (2) as a reference to the [^786][latest published census figures available on the date of the commencement of the Constitution (One Hundred and Seventh Amendment) Act, 2026].]]",
       "footnotes": [
         {
           "id": 81,
@@ -1730,16 +1744,24 @@
           "text": "Added by the Constitution (Forty-second Amendment) Act, 1976, s. 15 (w.e.f. 3-1-1977)."
         },
         {
-          "id": 88,
-          "text": "Subs. by the Constitution (Eighty-fourth Amendment) Act, 2001, s. 3, for “2000” (w.e.f. 21-2-2002)."
-        },
-        {
           "id": 89,
           "text": "Subs. by s.3, ibid., for certain words (w.e.f. 21-2-2002)."
         },
         {
-          "id": 90,
-          "text": "Subs. by the Constitution (Eighty-seventh Amendment) Act, 2003, s. 2, for “ 1991” (w.e.f. 22-6-2003)."
+          "id": 783,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 4, for “five hundred and thirty” (w.e.f. 12-12-2026)."
+        },
+        {
+          "id": 784,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 4, for “twenty” (w.e.f. 12-12-2026)."
+        },
+        {
+          "id": 785,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 4, for “until the relevant figures for the first census taken after the year 2026 have been published” (w.e.f. 12-12-2026)."
+        },
+        {
+          "id": 786,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 4, for “2001 census” (w.e.f. 12-12-2026)."
         }
       ],
       "source_first_line": "[^81] 81. Composition of the House of the People.—(1) [^82][Subject to the provisions of article 331 [^83]***], the House of the People shall consist of—"
@@ -1752,23 +1774,27 @@
       "heading": "General",
       "page": 69,
       "omitted": false,
-      "text": "Upon the completion of each census, the allocation of seats in the House of the People to the States and the division of each State into territorial constituencies shall be readjusted by such authority and in such manner as Parliament may by law determine:\nProvided that such readjustment shall not affect representation in the House of the People until the dissolution of the then existing House:\n[^91][Provided further that such readjustment shall take effect from such date as the President may, by order, specify and until such readjustment takes effect, any election to the House may be held on the basis of the territorial constituencies existing before such readjustment:\nProvided also that until the relevant figures for the first census taken after the year [^92][2026] have been published, it shall not be necessary to [^93][readjust,—\n(i) the allocation of seats in the House of the People to the States as readjusted on the basis of the 1971 census; and\n(ii) the division of each State into territorial constituencies as may be readjusted on the basis of the [^94][2001] census, under this article.]]",
+      "text": "Upon the completion of each census, the allocation of seats in the House of the People to the States and the division of each State into territorial constituencies shall be readjusted by such authority and in such manner as Parliament may by law determine:\nProvided that such readjustment shall not affect representation in the House of the People until the dissolution of the then existing House:\n[^91][Provided further that such readjustment shall take effect from such date as the President may, by order, specify and until such readjustment takes effect, any election to the House may be held on the basis of the territorial constituencies existing before such readjustment:\nProvided also that [^787][until the year 2051], it shall not be necessary to [^93][readjust,—\n(i) the allocation of seats in the House of the People to the States as readjusted [^788][in accordance with article 334A]; and\n(ii) the division of each State into territorial constituencies as may be readjusted on the basis of the [^789][latest published census figures available on the date of the commencement of the Constitution (One Hundred and Seventh Amendment) Act, 2026], under this article.]]",
       "footnotes": [
         {
           "id": 91,
           "text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 16 (w.e.f. 3-1-1977)."
         },
         {
-          "id": 92,
-          "text": "Subs. by the Constitution (Eighty-fourth Amendment) Act, 2001, s. 4, for “2000” (w.e.f. 21-2-2002)."
-        },
-        {
           "id": 93,
           "text": "Subs. by s.4, ibid., for certain words (w.e.f. 21-2-2002)."
         },
         {
-          "id": 94,
-          "text": "Subs. by the Constitution (Eighty-seventh Amendment) Act, 2003, s. 3, for “1991” (w.e.f. 22-6-2003)."
+          "id": 787,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 5, for “until the relevant figures for the first census taken after the year 2026 have been published” (w.e.f. 12-12-2026)."
+        },
+        {
+          "id": 788,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 5, for “on the basis of the 1971 census” (w.e.f. 12-12-2026)."
+        },
+        {
+          "id": 789,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 5, for “2001 census” (w.e.f. 12-12-2026)."
         }
       ],
       "source_first_line": "82. Readjustment after each census.—Upon the completion of each census, the allocation of seats in the House of the People to the States and the division of each State into territorial constituencies shall be readjusted by such authority and in such manner as Parliament may by law determine:"
@@ -3241,7 +3267,7 @@
       "heading": "General",
       "page": 107,
       "omitted": false,
-      "text": "(1) Subject to the provisions of article 333, the Legislative Assembly of each State shall consist of not more than five hundred, and not less than sixty, members chosen by direct election from territorial constituencies in the State.\n(2) For the purposes of clause (1), each State shall be divided into territorial constituencies in such manner that the ratio between the population of each constituency and the number of seats allotted to it shall, so far as practicable, be the same throughout the State.\n[^170][Explanation.—In this clause, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:\nProvided that the reference in this Explanation to the last preceding census of which the relevant figures have been published shall, until the relevant figures for the first census taken after the year [^171][2026] have been published, be construed as a reference to the [^172][2001] census.]\n(3) Upon the completion of each census, the total number of seats in the Legislative Assembly of each State and the division of each State into territorial constituencies shall be readjusted by such authority and in such manner as Parliament may by law determine:\nProvided that such readjustment shall not affect representation in the Legislative Assembly until the dissolution of the then existing Assembly:\n[^173][Provided further that such readjustment shall take effect from such date as the President may, by order, specify and until such readjustment takes effect, any election to the Legislative Assembly may be held on the basis of the territorial constituencies existing before such readjustment:\nProvided also that until the relevant figures for the first census taken after the year [^171][2026] have been published, it shall not be necessary to [^174][readjust—\n(i) the total number of seats in the Legislative Assembly of each State as readjusted on the basis of the 1971 census; and\n(ii) the division of such State into territorial constituencies as may be readjusted on the basis of the [^172][2001] census, under this clause.]",
+      "text": "(1) Subject to the provisions of article 333, the Legislative Assembly of each State shall consist of not more than [^790][six hundred and fifty], and not less than sixty, members chosen by direct election from territorial constituencies in the State.\n(2) For the purposes of clause (1), each State shall be divided into territorial constituencies in such manner that the ratio between the population of each constituency and the number of seats allotted to it shall, so far as practicable, be the same throughout the State.\n[^170][Explanation.—In this clause, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:\nProvided that the reference in this Explanation to the last preceding census of which the relevant figures have been published shall, [^791][until the year 2051, be construed as a reference to the latest published census figures available on the date of the commencement of the Constitution (One Hundred and Seventh Amendment) Act, 2026].]\n(3) Upon the completion of each census, the total number of seats in the Legislative Assembly of each State and the division of each State into territorial constituencies shall be readjusted by such authority and in such manner as Parliament may by law determine:\nProvided that such readjustment shall not affect representation in the Legislative Assembly until the dissolution of the then existing Assembly:\n[^173][Provided further that such readjustment shall take effect from such date as the President may, by order, specify and until such readjustment takes effect, any election to the Legislative Assembly may be held on the basis of the territorial constituencies existing before such readjustment:\nProvided also that [^792][until the year 2051], it shall not be necessary to [^174][readjust—\n(i) the total number of seats in the Legislative Assembly of each State as readjusted [^793][in accordance with article 334A]; and\n(ii) the division of such State into territorial constituencies as may be readjusted on the basis of the [^794][latest published census figures available on the date of the commencement of the Constitution (One Hundred and Seventh Amendment) Act, 2026], under this clause.]",
       "footnotes": [
         {
           "id": 169,
@@ -3252,20 +3278,32 @@
           "text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 29, for the Explanation (w.e.f. 3-1-1977)."
         },
         {
-          "id": 171,
-          "text": "Subs. by the Constitution (Eighty-fourth Amendment) Act, 2001, s. 5, for “2000” (w.e.f. 21-2-2002)."
-        },
-        {
-          "id": 172,
-          "text": "Subs. by the Constitution (Eighty-seventh Amendment) Act, 2003, s. 4, for “1991” (w.e.f. 22-6-2003). The figures “1991” were substituted for the original figures “1971” by the Constitution (Eighty-fourth Amendment) Act, 2001, s. 5 (w.e.f. 21-2-2002)."
-        },
-        {
           "id": 173,
           "text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 29 (w.e.f. 3-1-1977)."
         },
         {
           "id": 174,
           "text": "Subs. by the Constitution (Eighty-fourth Amendment) Act, 2001, s. 5, for certain words (w.e.f. 21-2-2002)."
+        },
+        {
+          "id": 790,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 6, for “five hundred” (w.e.f. 12-12-2026)."
+        },
+        {
+          "id": 791,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 6, for “until the relevant figures for the first census taken after the year 2026 have been published, be construed as a reference to the 2001 census” (w.e.f. 12-12-2026)."
+        },
+        {
+          "id": 792,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 6, for “until the relevant figures for the first census taken after the year 2026 have been published” (w.e.f. 12-12-2026)."
+        },
+        {
+          "id": 793,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 6, for “on the basis of the 1971 census” (w.e.f. 12-12-2026)."
+        },
+        {
+          "id": 794,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 6, for “2001 census” (w.e.f. 12-12-2026)."
         }
       ],
       "source_first_line": "[^169] 170. Composition of the Legislative Assemblies.—(1) Subject to the provisions of article 333, the Legislative Assembly of each State shall consist of not more than five hundred, and not less than sixty, members chosen by direct election from territorial constituencies in the State."
@@ -6758,7 +6796,7 @@
       "heading": null,
       "page": 220,
       "omitted": false,
-      "text": "(1) Seats shall be reserved in the House of the People for —\n(a) the Scheduled Castes;\n[^360][(b) the Scheduled Tribes except the Scheduled Tribes in the autonomous districts of Assam; and]\n(c) the Scheduled Tribes in the autonomous districts of Assam.\n(2) The number of seats reserved in any State [^361][or Union territory] for the Scheduled Castes or the Scheduled Tribes under clause (1) shall bear, as nearly as may be, the same proportion to the total number of seats allotted to that State [^361][or Union territory] in the House of the People as the population of the Scheduled Castes in the State [^361][or Union territory] or of the Scheduled Tribes in the State [^361][or Union territory] or part of the State [^361][or Union territory], as the case may be, in respect of which seats are so reserved, bears to the total population of the State [^361][or Union territory].\n[^362][(3) Notwithstanding anything contained in clause (2), the number of seats reserved in the House of the People for the Scheduled Tribes in the autonomous districts of Assam shall bear to the total number of seats allotted to that State a proportion not less than the population of the Scheduled Tribes in the said autonomous districts bears to the total population of the State.]\n[^363][Explanation.—In this article and in article 332, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:\nProvided that the reference in this Explanation to the last preceding census of which the relevant figures have been published shall, until the relevant figures for the first census taken after the year [^364][2026] have been published, be construed as a reference to the [^365][2001] census.]",
+      "text": "(1) Seats shall be reserved in the House of the People for —\n(a) the Scheduled Castes;\n[^360][(b) the Scheduled Tribes except the Scheduled Tribes in the autonomous districts of Assam; and]\n(c) the Scheduled Tribes in the autonomous districts of Assam.\n(2) The number of seats reserved in any State [^361][or Union territory] for the Scheduled Castes or the Scheduled Tribes under clause (1) shall bear, as nearly as may be, the same proportion to the total number of seats allotted to that State [^361][or Union territory] in the House of the People as the population of the Scheduled Castes in the State [^361][or Union territory] or of the Scheduled Tribes in the State [^361][or Union territory] or part of the State [^361][or Union territory], as the case may be, in respect of which seats are so reserved, bears to the total population of the State [^361][or Union territory].\n[^362][(3) Notwithstanding anything contained in clause (2), the number of seats reserved in the House of the People for the Scheduled Tribes in the autonomous districts of Assam shall bear to the total number of seats allotted to that State a proportion not less than the population of the Scheduled Tribes in the said autonomous districts bears to the total population of the State.]\n[^363][Explanation.—In this article and in article 332, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:\nProvided that the reference in this Explanation to the last preceding census of which the relevant figures have been published shall, [^795][until the year 2051, be construed as a reference to the latest published census figures available on the date of the commencement of the Constitution (One Hundred and Seventh Amendment) Act, 2026].]",
       "footnotes": [
         {
           "id": 360,
@@ -6777,12 +6815,8 @@
           "text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 47 (w.e.f. 3-1-1977)."
         },
         {
-          "id": 364,
-          "text": "Subs. by the Constitution (Eighty-fourth Amendment) Act, 2001, s. 6, for “2000” (w.e.f. 21-2-2002)."
-        },
-        {
-          "id": 365,
-          "text": "Subs. by the Constitution (Eighty-seventh Amendment) Act, 2003, s. 5, for “1991” (w.e.f. 22-6-2003)."
+          "id": 795,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 7, for “until the relevant figures for the first census taken after the year 2026 have been published, be construed as a reference to the 2001 census” (w.e.f. 12-12-2026)."
         }
       ],
       "source_first_line": "330. Reservation of seats for Scheduled Castes and Scheduled Tribes in the House of the People.—(1) Seats shall be reserved in the House of the People for —"
@@ -6824,7 +6858,7 @@
       "heading": null,
       "page": 221,
       "omitted": false,
-      "text": "(1) Seats shall be reserved for the Scheduled Castes and the Scheduled Tribes, [^367][except the Scheduled Tribes in the autonomous districts of Assam], in the Legislative Assembly of every State [^368]***.\n(2) Seats shall be reserved also for the autonomous districts in the Legislative Assembly of the State of Assam.\n(3) The number of seats reserved for the Scheduled Castes or the Scheduled Tribes in the Legislative Assembly of any State under clause (1) shall bear, as nearly as may be, the same proportion to the total number of seats in the Assembly as the population of the Scheduled Castes in the State or of the Scheduled Tribes in the State or part of the State, as the case may be, in respect of which seats are so reserved, bears to the total population of the State.\n[^369][(3A) Notwithstanding anything contained in clause (3), until the taking effect, under article 170, of the re-adjustment, on the basis of the first census after the year [^370][2026], of the number of seats in the Legislative Assemblies of the States of Arunachal Pradesh, Meghalaya, Mizoram and Nagaland, the seats which shall be reserved for the Scheduled Tribes in the Legislative Assembly of any such State shall be,—\n(a) if all the seats in the Legislative Assembly of such State in existence on the date of coming into force of the Constitution (Fifty-seventh Amendment) Act, 1987 (hereafter in this clause referred to as the existing Assembly) are held by members of the Scheduled Tribes, all the seats except one;\n(b) in any other case, such number of seats as bears to the total number of seats, a proportion not less than the number (as on the said date) of members belonging to the Scheduled Tribes in the existing Assembly bears to the total number of seats in the existing Assembly.]\n[^371][(3B) Notwithstanding anything contained in clause (3), until the re-adjustment, under article 170, takes effect on the basis of the first census after the year [^372][2026], of the number of seats in the Legislative Assembly of the State of Tripura, the seats which shall be reserved for the Scheduled Tribes in the Legislative Assembly shall be, such number of seats as bears to the total number of seats, a proportion not less than the number, as on the date of coming into force of the Constitution (Seventy-second Amendment) Act, 1992, of members belonging to the Scheduled Tribes in the Legislative Assembly in existence on the said date bears to the total number of seats in that Assembly.]\n(4) The number of seats reserved for an autonomous district in the Legislative Assembly of the State of Assam shall bear to the total number of seats in that Assembly a proportion not less than the population of the district bears to the total population of the State.\n(5) The constituencies for the seats reserved for any autonomous district of Assam shall not comprise any area outside that district [^373]***.\n(6) No person who is not a member of a Scheduled Tribe of any autonomous district of the State of Assam shall be eligible for election to the Legislative Assembly of the State from any constituency of that district [^373]***:\n[^374][Provided that for elections to the Legislative Assembly of the State of Assam, the representation of the Scheduled Tribes and non-Scheduled Tribes in the constituencies included in the Bodoland Territorial Areas District, so notified, and existing prior to the constitution of Bodoland Territorial Areas District, shall be maintained.]",
+      "text": "(1) Seats shall be reserved for the Scheduled Castes and the Scheduled Tribes, [^367][except the Scheduled Tribes in the autonomous districts of Assam], in the Legislative Assembly of every State [^368]***.\n(2) Seats shall be reserved also for the autonomous districts in the Legislative Assembly of the State of Assam.\n(3) The number of seats reserved for the Scheduled Castes or the Scheduled Tribes in the Legislative Assembly of any State under clause (1) shall bear, as nearly as may be, the same proportion to the total number of seats in the Assembly as the population of the Scheduled Castes in the State or of the Scheduled Tribes in the State or part of the State, as the case may be, in respect of which seats are so reserved, bears to the total population of the State.\n[^369][(3A) Notwithstanding anything contained in clause (3), until [^796][the readjustment, under article 170, takes effect after the year 2051], of the number of seats in the Legislative Assemblies of the States of Arunachal Pradesh, Meghalaya, Mizoram and Nagaland, the seats which shall be reserved for the Scheduled Tribes in the Legislative Assembly of any such State shall be,—\n(a) if all the seats in the Legislative Assembly of such State in existence on the date of coming into force of the Constitution (Fifty-seventh Amendment) Act, 1987 (hereafter in this clause referred to as the existing Assembly) are held by members of the Scheduled Tribes, all the seats except one;\n(b) in any other case, such number of seats as bears to the total number of seats, a proportion not less than the number (as on the said date) of members belonging to the Scheduled Tribes in the existing Assembly bears to the total number of seats in the existing Assembly.]\n[^371][(3B) Notwithstanding anything contained in clause (3), until the re-adjustment, under article 170, takes effect [^797][after the year 2051], of the number of seats in the Legislative Assembly of the State of Tripura, the seats which shall be reserved for the Scheduled Tribes in the Legislative Assembly shall be, such number of seats as bears to the total number of seats, a proportion not less than the number, as on the date of coming into force of the Constitution (Seventy-second Amendment) Act, 1992, of members belonging to the Scheduled Tribes in the Legislative Assembly in existence on the said date bears to the total number of seats in that Assembly.]\n(4) The number of seats reserved for an autonomous district in the Legislative Assembly of the State of Assam shall bear to the total number of seats in that Assembly a proportion not less than the population of the district bears to the total population of the State.\n(5) The constituencies for the seats reserved for any autonomous district of Assam shall not comprise any area outside that district [^373]***.\n(6) No person who is not a member of a Scheduled Tribe of any autonomous district of the State of Assam shall be eligible for election to the Legislative Assembly of the State from any constituency of that district [^373]***:\n[^374][Provided that for elections to the Legislative Assembly of the State of Assam, the representation of the Scheduled Tribes and non-Scheduled Tribes in the constituencies included in the Bodoland Territorial Areas District, so notified, and existing prior to the constitution of Bodoland Territorial Areas District, shall be maintained.]",
       "footnotes": [
         {
           "id": 367,
@@ -6839,16 +6873,8 @@
           "text": "Ins. by the Constitution (Fifty-seventh Amendment) Act, 1987, s. 2 (w.e.f. 21-9-1987)."
         },
         {
-          "id": 370,
-          "text": "Subs. by the Constitution (Eighty-fourth Amendment) Act, 2001, s. 7, for “2000” (w.e.f. 21-2-2002)."
-        },
-        {
           "id": 371,
           "text": "Ins. by the Constitution (Seventy-second Amendment) Act, 1992, s. 2 (w.e.f. 5-12-1992)."
-        },
-        {
-          "id": 372,
-          "text": "Subs. by the Constitution (Eighty-fourth Amendment) Act, 2001, s. 7, for “2000” (w.e.f. 21-2-2002)."
         },
         {
           "id": 373,
@@ -6857,6 +6883,14 @@
         {
           "id": 374,
           "text": "Ins. by the Constitution (Ninetieth Amendment) Act, 2003, s. 2 (w.e.f. 28-9-2003)."
+        },
+        {
+          "id": 796,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 8, for “the taking effect, under article 170, of the re-adjustment, on the basis of the first census after the year 2026” (w.e.f. 12-12-2026)."
+        },
+        {
+          "id": 797,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 8, for “on the basis of the first census after the year 2026” (w.e.f. 12-12-2026)."
         }
       ],
       "source_first_line": "332. Reservation of seats for Scheduled Castes and Scheduled Tribes in the Legislative Assemblies of the States.—(1) Seats shall be reserved for the Scheduled Castes and the Scheduled Tribes, [^367][except the Scheduled Tribes in the autonomous districts of Assam], in the Legislative Assembly of every State [^368]***."
@@ -6922,20 +6956,20 @@
     },
     {
       "number": "334A",
-      "title": "Reservation of seats and special representation to cease after certain period. Reservation of seats for women take effect",
+      "title": "Reservation of seats for women to take effect",
       "part": "XVI",
       "chapter": null,
       "heading": null,
       "page": 224,
       "omitted": false,
-      "text": "(1) Notwithstanding anything in the foregoing provision of this Part or Part VIII, the provisions of the Constitution relating to the reservation of seats for women in the House of the People, the Legislative Assembly of a State and the Legislative Assembly of the National Capital Territory of Delhi shall come into effect after an exercise of delimitation is undertaken for this purpose after the relevant figures for the first census taken after commencement of the Constitution (One Hundred and Sixth Amendment) Act, 2023 have been published and shall cease to have effect on the expiration of a period of fifteen years from such commencement.\n(2) Subject to the provisions of articles 239AA, 330A and 332A, seats reserved for women in the House of the People, the Legislative Assembly of a State and the Legislative Assembly of the National Capital Territory of Delhi shall continue till such date as the Parliament may by law determine.\n(3) Rotation of seats reserved for women in the House of the People, the Legislative Assembly of a State and the Legislative Assembly of the National Capital Territory of Delhi shall take effect after each subsequent exercise of delimitation as the Parliament may by law determine.\n(4) Nothing in this article shall affect any representation in the House of the People, the Legislative Assembly of a State or the Legislative Assembly of the National Capital Territory of Delhi until the dissolution of the then existing House of the People, Legislative Assembly of a State or the Legislative Assembly of the National Capital Territory of Delhi.]",
+      "text": "(1) Notwithstanding anything in the foregoing provisions of this Part or Part VIII, the reservation of seats for women in the House of the People, the Legislative Assembly of a State, the Legislative Assembly of the National Capital Territory of Delhi, the Legislative Assembly of the Union territory of Puducherry and the Legislative Assembly of the Union territory of Jammu and Kashmir shall take effect after the first delimitation exercise undertaken upon the commencement of the Constitution (One Hundred and Seventh Amendment) Act, 2026:\nProvided that for the purposes of giving immediate effect to such reservation, the delimitation so undertaken shall provide for an increase of fifty per cent. in—\n(a) the number of seats allocated to each State and Union territory in the House of the People; and\n(b) the total number of seats in the Legislative Assembly of each State and Union territory,\nover and above the number of seats existing immediately before such delimitation.\n(2) The reservation of seats for women in the House of the People, the Legislative Assembly of a State, the Legislative Assembly of the National Capital Territory of Delhi, the Legislative Assembly of the Union territory of Puducherry and the Legislative Assembly of the Union territory of Jammu and Kashmir shall cease to have effect on the expiration of a period of fifteen years from the commencement of the Constitution (One Hundred and Sixth Amendment) Act, 2023 unless Parliament may by law extend the period for such further time as it may specify in this behalf.\n(3) The reservation of seats for women in the House of the People, the Legislative Assembly of a State, the Legislative Assembly of the National Capital Territory of Delhi, the Legislative Assembly of the Union territory of Puducherry and the Legislative Assembly of the Union territory of Jammu and Kashmir shall be allotted by rotation in a State or a Union territory, by such authority and in such manner, as Parliament may by law determine.\n(4) Nothing in this article shall affect any representation in the House of the People, the Legislative Assembly of a State, the Legislative Assembly of the National Capital Territory of Delhi, the Legislative Assembly of the Union territory of Puducherry or the Legislative Assembly of the Union territory of Jammu and Kashmir until the dissolution of the then existing House of the People or the Legislative Assembly of a State or Union territory.]",
       "footnotes": [
         {
-          "id": 380,
-          "text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s. 5 (date yet (w.e.f. 16-4-2026). to be notified)."
+          "id": 798,
+          "text": "Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 9, for article 334A (w.e.f. 12-12-2026). Article 334A was earlier inserted by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s. 5 (w.e.f. 16-4-2026)."
         }
       ],
-      "source_first_line": "[^380] 334A. Reservation of seats for women take effect. — (1) Notwithstanding anything in the foregoing provision of this Part or Part VIII, the provisions of the Constitution relating to the reservation of seats for women in the House of the People, the Legislative Assembly of a State and the Legislative Assembly of the National Capital Territory of Delhi shall come into effect after an exercise of delimitation is undertaken for this purpose after the relevant figures for the first census taken after commencement of the Constitution (One Hundred and Sixth Amendment) Act, 2023 have been published and shall cease to have effect on the expiration of a period of fifteen years from such commencement."
+      "source_first_line": "[^798][334A. Reservation of seats for women to take effect.—(1) Notwithstanding anything in the foregoing provisions of this Part or Part VIII, the reservation of seats for women in the House of the People, the Legislative Assembly of a State, the Legislative Assembly of the National Capital Territory of Delhi, the Legislative Assembly of the Union territory of Puducherry and the Legislative Assembly of the Union territory of Jammu and Kashmir shall take effect after the first delimitation exercise undertaken upon the commencement of the Constitution (One Hundred and Seventh Amendment) Act, 2026:"
     },
     {
       "number": "335",

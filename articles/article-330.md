@@ -16,7 +16,7 @@
 
 [^363][Explanation.—In this article and in article 332, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:
 
-Provided that the reference in this Explanation to the last preceding census of which the relevant figures have been published shall, until the relevant figures for the first census taken after the year [^364][2026] have been published, be construed as a reference to the [^365][2001] census.]
+Provided that the reference in this Explanation to the last preceding census of which the relevant figures have been published shall, [^795][until the year 2051, be construed as a reference to the latest published census figures available on the date of the commencement of the Constitution (One Hundred and Seventh Amendment) Act, 2026].]
 
 ---
 
@@ -24,5 +24,4 @@ Provided that the reference in this Explanation to the last preceding census of 
 [^361]: Ins. by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).
 [^362]: Ins. by the Constitution (Thirty-first Amendment) Act, 1973, s. 3 (w.e.f. 17-10-1973).
 [^363]: Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 47 (w.e.f. 3-1-1977).
-[^364]: Subs. by the Constitution (Eighty-fourth Amendment) Act, 2001, s. 6, for “2000” (w.e.f. 21-2-2002).
-[^365]: Subs. by the Constitution (Eighty-seventh Amendment) Act, 2003, s. 5, for “1991” (w.e.f. 22-6-2003).
+[^795]: Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 7, for “until the relevant figures for the first census taken after the year 2026 have been published, be construed as a reference to the 2001 census” (w.e.f. 12-12-2026).

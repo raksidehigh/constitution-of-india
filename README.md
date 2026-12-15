@@ -22,11 +22,11 @@ https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/article
 
 | | |
 |---|---|
-| Text as on | **10 September 2026** |
-| Amendments included | up to the **Constitution (One Hundred and Sixth Amendment) Act, 2023** |
+| Text as on | **12 December 2026** |
+| Amendments included | up to the **Constitution (One Hundred and Seventh Amendment) Act, 2026** |
 | Also includes | Kerala (Alteration of Name) Act, 2026 ("Keralam") |
-| Not yet included | Constitution (132nd Amendment) Bill, 2026: passed by Parliament and ratified by the states in Dec 2026, waiting for President's assent. Once signed, it becomes the **Constitution (107th Amendment) Act, 2026** (Bill numbers and Act numbers are different). |
-| Source | "The Constitution of India 2026 (English Version)", Legislative Department, Ministry of Law and Justice, legislative.gov.in (uploaded 15/10/2026) |
+| Base text | "The Constitution of India 2026 (English Version)", Legislative Department, Ministry of Law and Justice, legislative.gov.in (uploaded 15/10/2026, text as on 10 September 2026) |
+| Later changes | Applied from the official Gazette text. See [Updates since the base text](#updates-since-the-base-text). |
 
 ## What's inside
 
@@ -35,7 +35,9 @@ preamble.md
 articles/article-1.md … article-395.md      501 files (incl. 21A, 243ZH, 371J …)
 schedules/schedule-01.md … schedule-12.md
 data/constitution.json                      everything in one file
-scripts/build.py                            PDF → these files
+scripts/build.py                            PDF → these files (first build)
+scripts/render.py                           data/constitution.json → the Markdown files
+scripts/amendments/                         one script per amendment applied after the base PDF
 scripts/check_against_pdf.py                checks the output against the PDF text
 scripts/stats.py                            quick sanity checks
 scripts/make_index.py                       writes data/index.json
@@ -43,7 +45,7 @@ data/index.json                             lookup table: number, title, Part, p
 AGENTS.md, llms.txt                         guides for AI agents
 ```
 
-**Counts:** 26 Parts, 501 Articles (35 of them omitted), 12 Schedules, 3 Appendices, 779 amendment footnotes.
+**Counts:** 26 Parts, 501 Articles (35 of them omitted), 12 Schedules, 3 Appendices, 783 amendment footnotes.
 
 ## How an Article looks
 
@@ -67,7 +69,7 @@ The State shall provide free and compulsory education to all children of the age
 
 ```json
 {
-  "meta": { "as_on": "10 September 2026", "counts": { "articles": 501 } },
+  "meta": { "as_on": "12 December 2026", "counts": { "articles": 501 } },
   "preamble": "WE, THE PEOPLE OF INDIA, …",
   "parts": [ { "number": "III", "title": "Fundamental Rights", "footnotes": [] } ],
   "articles": [
@@ -122,9 +124,19 @@ pdftotext constitution.pdf raw.txt            # from poppler-utils
 python3 scripts/check_against_pdf.py out/constitution.json raw.txt
 ```
 
+## Updates since the base text
+
+| Act | Assent | In force | What changed |
+|---|---|---|---|
+| Constitution (One Hundred and Seventh Amendment) Act, 2026 | 12 Dec 2026 | 12 Dec 2026 | Articles 54, 55, 81, 82, 170, 330, 332; Article 334A replaced. Lok Sabha up to 815 + 35 seats, State Assemblies up to 650, census references moved to 2051, new rules for women's reservation. Source: Gazette of India, Extraordinary, Part II, Section 1, No. 53, 12 Dec 2026. |
+
 ## Updating when a new amendment becomes law
 
-1. Download that Amendment Act (a short PDF) from legislative.gov.in.
-2. Edit only the Articles or Schedules it changes, and add a footnote saying which Act changed them.
-3. Update `meta` in the JSON and the Version table above.
-4. Make one commit per amendment, e.g. `132nd Amendment Act, 2026`. Then `git log` becomes the amendment history.
+`data/constitution.json` is the source of truth. The Markdown files are generated from it.
+
+1. Get the Amendment Act's official text (Gazette of India / legislative.gov.in).
+2. Add a script `scripts/amendments/aNNN_YEAR.py` that makes each change exactly as the Act says. Copy `a107_2026.py` as a template: every change names the exact old words and stops if they aren't found exactly once.
+3. Add a footnote for every change in the official style: `Subs. by the Constitution (… Amendment) Act, YEAR, s. N, for “old words” (w.e.f. D-M-YYYY).`
+4. Run `python3 scripts/amendments/aNNN_YEAR.py && python3 scripts/render.py`.
+5. Update the Version table and "Updates since the base text" above.
+6. One commit per amendment, then a new release. `git log` becomes the amendment history.

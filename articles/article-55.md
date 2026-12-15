@@ -16,9 +16,9 @@
 
 [^63][Explanation.—In this article, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:
 
-Provided that the reference in this Explanation to the last preceding census of which the relevant figures have been published shall, until the relevant figures for the first census taken after the year [^64][2026] have been published, be construed as a reference to the 1971 census.]
+Provided that the reference in this Explanation to the last preceding census of which the relevant figures have been published shall, [^782][until the year 2051], be construed as a reference to the 1971 census.]
 
 ---
 
 [^63]: Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 12, for the Explanation (w.e.f. 3-1-1977).
-[^64]: Subs. by the Constitution (Eighty-fourth Amendment) Act, 2001, s. 2, for “2000” (w.e.f. 21-2-2002).
+[^782]: Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 3, for “until the relevant figures for the first census taken after the year 2026 have been published” (w.e.f. 12-12-2026).
