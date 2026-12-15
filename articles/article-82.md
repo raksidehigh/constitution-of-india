@@ -17,7 +17,7 @@ Provided also that [^787][until the year 2051], it shall not be necessary to [^9
 ---
 
 [^91]: Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 16 (w.e.f. 3-1-1977).
-[^93]: Subs. by s.4, ibid., for certain words (w.e.f. 21-2-2002).
+[^93]: Subs. by the Constitution (Eighty-fourth Amendment) Act, 2001, s. 4, for certain words (w.e.f. 21-2-2002).
 [^787]: Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 5, for “until the relevant figures for the first census taken after the year 2026 have been published” (w.e.f. 12-12-2026).
 [^788]: Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 5, for “on the basis of the 1971 census” (w.e.f. 12-12-2026).
 [^789]: Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 5, for “2001 census” (w.e.f. 12-12-2026).

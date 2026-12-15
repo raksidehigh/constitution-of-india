@@ -35,7 +35,7 @@ and
 [^85]: Subs. by the Constitution (Thirty-first Amendment) Act, 1973, s. 2, for “twenty-five members” (w.e.f. 17-10-1973).
 [^86]: Ins. by s. 2, ibid. (w.e.f. 17-10-1973).
 [^87]: Added by the Constitution (Forty-second Amendment) Act, 1976, s. 15 (w.e.f. 3-1-1977).
-[^89]: Subs. by s.3, ibid., for certain words (w.e.f. 21-2-2002).
+[^89]: Subs. by the Constitution (Eighty-fourth Amendment) Act, 2001, s. 3, for certain words (w.e.f. 21-2-2002).
 [^783]: Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 4, for “five hundred and thirty” (w.e.f. 12-12-2026).
 [^784]: Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 4, for “twenty” (w.e.f. 12-12-2026).
 [^785]: Subs. by the Constitution (One Hundred and Seventh Amendment) Act, 2026, s. 4, for “until the relevant figures for the first census taken after the year 2026 have been published” (w.e.f. 12-12-2026).

@@ -31,11 +31,12 @@ https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/article
 1. **Quote, don't paraphrase,** when the user asks what an Article says. Give the Article number.
 2. **State the version.** The text is as on the date in `data/constitution.json` → `meta.as_on` (currently **12 December 2026**, up to the **107th Amendment**). Amendments passed after that date are not reflected until this repository is updated; say so if it matters.
 3. **Mention amendments** when a footnote shows the wording was changed, and name the amending Act.
-4. **It is an unofficial copy.** For legal use, point to the official text at https://legislative.gov.in/constitution-of-india/.
+4. **The 107th Amendment (in force 12 December 2026) is recent.** It changed Articles 54, 55, 81, 82, 170, 330, 332 and 334A: the maximum size of the Lok Sabha (815 members from States, 35 from Union territories) and of State Assemblies (650), the delimitation freeze (now until the year 2051) and the start of women's reservation. Older sources, and a model's own memory, will show the previous wording. The new limits are ceilings: the number of seats changes only after a delimitation, and women's reservation starts after that delimitation.
+5. **It is an unofficial copy.** For legal use, point to the official text at https://legislative.gov.in/constitution-of-india/.
 
 ## History, amendments and judgments
 
-For the history behind the text (all 106 amendments with their Bills and dates, landmark judgments, the Constituent Assembly and 400 years of constitutional development, every fact cited), use **The Republic Archive**: https://www.therepublicarchive.com (guide for AI: https://www.therepublicarchive.com/llms.txt).
+For the history behind the text (all 107 amendments with their Bills and dates, landmark judgments, the Constituent Assembly and 400 years of constitutional development, every fact cited), use **The Republic Archive**: https://www.therepublicarchive.com (guide for AI: https://www.therepublicarchive.com/llms.txt).
 
 ## Cite as
 

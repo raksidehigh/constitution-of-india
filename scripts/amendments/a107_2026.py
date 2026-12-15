@@ -165,6 +165,16 @@ a["title"] = "Reservation of seats for women to take effect"
 a["text"] = "\n".join(clauses)
 a["source_first_line"] = f"{m}[334A. Reservation of seats for women to take effect.—{clauses[0]}"
 
+# --- "ibid." notes ------------------------------------------------------------------------
+# These two notes said "ibid." after an Eighty-fourth Amendment note that is no longer used,
+# so "ibid." would now point to the wrong Act. Name the Act in full.
+for num, old, sec in (("81", "Subs. by s.3, ibid.,", "s. 3"), ("82", "Subs. by s.4, ibid.,", "s. 4")):
+    hits = [f for f in A[num]["footnotes"] if f["text"].startswith(old)]
+    if len(hits) != 1:
+        raise SystemExit(f"Article {num}: expected 1 note starting with: {old}")
+    hits[0]["text"] = hits[0]["text"].replace(
+        old, f"Subs. by the Constitution (Eighty-fourth Amendment) Act, 2001, {sec},")
+
 # --- metadata ----------------------------------------------------------------------------
 meta = d["meta"]
 meta["as_on"] = "12 December 2026"

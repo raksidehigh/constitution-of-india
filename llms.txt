@@ -26,5 +26,5 @@ Fetch one Article directly: https://raw.githubusercontent.com/raksidehigh/consti
 
 ## Related
 
-- [The Republic Archive: the history behind the text, all 106 amendments, landmark judgments, every fact cited](https://www.therepublicarchive.com)
+- [The Republic Archive: the history behind the text, all 107 amendments, landmark judgments, every fact cited](https://www.therepublicarchive.com)
 - [Official text (Legislative Department, Government of India)](https://legislative.gov.in/constitution-of-india/)

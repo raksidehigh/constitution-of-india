@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/article
 - [`data/index.json`](data/index.json): number, title, Part and file path of every Article and Schedule (small; start here).
 - [`data/constitution.json`](data/constitution.json): everything in one file.
 - [`AGENTS.md`](AGENTS.md): how AI agents should fetch, quote and cite the text. [`llms.txt`](llms.txt) is a short map of the repo.
-- For the history behind the text (all 106 amendments, landmark judgments, the Constituent Assembly), see **[The Republic Archive](https://www.therepublicarchive.com)**, which is built on this data.
+- For the history behind the text (all 107 amendments, landmark judgments, the Constituent Assembly), see **[The Republic Archive](https://www.therepublicarchive.com)**, which is built on this data.
 
 ## Version
 
