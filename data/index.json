@@ -10,7 +10,7 @@
   "note": "Unofficial machine-readable copy. Always check against the official PDF.",
   "counts": {
    "parts": 26,
-   "articles": 501,
+   "articles": 506,
    "articles_omitted": 35,
    "schedules": 12,
    "appendices": 3,
@@ -2544,6 +2544,15 @@
    "path": "articles/article-243H.md"
   },
   {
+   "number": "243I",
+   "title": "Constitution of Finance Commission to review financial position",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243I.md"
+  },
+  {
    "number": "243J",
    "title": "Audit of accounts of Panchayats",
    "part": "IX",
@@ -2587,6 +2596,15 @@
    "omitted": false,
    "amended": false,
    "path": "articles/article-243N.md"
+  },
+  {
+   "number": "243O",
+   "title": "Bar to interference by courts in electoral matters",
+   "part": "IX",
+   "part_title": "The Panchayats",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243O.md"
   },
   {
    "number": "243P",
@@ -2760,6 +2778,15 @@
    "path": "articles/article-243ZH.md"
   },
   {
+   "number": "243ZI",
+   "title": "Incorporation of co-operative societies",
+   "part": "IXB",
+   "part_title": "The Co-Operative Societies",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZI.md"
+  },
+  {
    "number": "243ZJ",
    "title": "Number and term of members of board and its office bearers",
    "part": "IXB",
@@ -2803,6 +2830,15 @@
    "omitted": false,
    "amended": false,
    "path": "articles/article-243ZN.md"
+  },
+  {
+   "number": "243ZO",
+   "title": "Right of a member to get information",
+   "part": "IXB",
+   "part_title": "The Co-Operative Societies",
+   "omitted": false,
+   "amended": false,
+   "path": "articles/article-243ZO.md"
   },
   {
    "number": "243ZP",
@@ -4297,6 +4333,15 @@
    "omitted": false,
    "amended": true,
    "path": "articles/article-371H.md"
+  },
+  {
+   "number": "371-I",
+   "title": "Special provision with respect to the State of Goa",
+   "part": "XXI",
+   "part_title": "Temporary, Transitional and Special Provisions",
+   "omitted": false,
+   "amended": true,
+   "path": "articles/article-371-I.md"
   },
   {
    "number": "371J",

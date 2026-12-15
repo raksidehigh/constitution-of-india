@@ -10,9 +10,8 @@ Provided that if any question arises whether any matter is or is not a matter as
 
 Provided further that if the President on receipt of a report from the Governor or otherwise is satisfied that it is no longer necessary for the Governor to have special responsibility with respect to law and order in the State of Arunachal Pradesh, he may by order direct that the Governor shall cease to have such responsibility with effect from such date as may be specified in the order;
 
-(b) the Legislative Assembly of the State of Arunachal Pradesh shall consist of not less than thirty members.] [^490][371-I. Special provision with respect to the State of Goa.—Notwithstanding anything in this Constitution, the Legislative Assembly of the State of Goa shall consist of not less than thirty members.]
+(b) the Legislative Assembly of the State of Arunachal Pradesh shall consist of not less than thirty members.]
 
 ---
 
 [^489]: Art. 371H ins. by the Constitution (Fifty-fifth Amendment) Act, 1986, s. 2 (w.e.f. 20-2-1987).
-[^490]: Art. 371-I ins. by the Constitution (Fifty-sixth Amendment) Act, 1987, s. 2 (w.e.f. 30-5-1987).

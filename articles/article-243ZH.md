@@ -19,5 +19,3 @@ In this Part, unless the context otherwise requires,—
 (g) “State Act” means any law made by the Legislature of a State;
 
 (h) “State level co-operative society” means a co-operative society having its area of operation extending to the whole of a State and defined as such in any law made by the Legislature of a State.
-
-243ZI. Incorporation of co-operative societies.—Subject to the provisions of this Part, the Legislature of a State may, by law, make provisions with respect to the incorporation, regulation and winding up of co-operative societies based on the principles of voluntary formation, democratic member-control, member-economic participation and autonomous functioning.

@@ -32,7 +32,7 @@ https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/article
 
 ```
 preamble.md
-articles/article-1.md … article-395.md      501 files (incl. 21A, 243ZH, 371J …)
+articles/article-1.md … article-395.md      506 files (incl. 21A, 243ZH, 371-I, 371J …)
 schedules/schedule-01.md … schedule-12.md
 data/constitution.json                      everything in one file
 scripts/build.py                            PDF → these files (first build)
@@ -45,7 +45,7 @@ data/index.json                             lookup table: number, title, Part, p
 AGENTS.md, llms.txt                         guides for AI agents
 ```
 
-**Counts:** 26 Parts, 501 Articles (35 of them omitted), 12 Schedules, 3 Appendices, 783 amendment footnotes.
+**Counts:** 26 Parts, 506 Articles (35 of them omitted), 12 Schedules, 3 Appendices, 783 amendment footnotes.
 
 ## How an Article looks
 
@@ -69,7 +69,7 @@ The State shall provide free and compulsory education to all children of the age
 
 ```json
 {
-  "meta": { "as_on": "12 December 2026", "counts": { "articles": 501 } },
+  "meta": { "as_on": "12 December 2026", "counts": { "articles": 506 } },
   "preamble": "WE, THE PEOPLE OF INDIA, …",
   "parts": [ { "number": "III", "title": "Fundamental Rights", "footnotes": [] } ],
   "articles": [

@@ -71,7 +71,7 @@ def contents_articles():
                 if not t:
                     continue
                 x = l["bbox"][0]
-                m = re.fullmatch(r"\[?(\d+[A-Z]*)\.?\s*(.*)", t)
+                m = re.fullmatch(r"\[?(\d+[A-Z]*(?:-[A-Z]+)?)\.?\s*(.*)", t)
                 if m and 84 <= x <= 112:
                     cur = [m.group(1), m.group(2)]
                     rows.append(cur)
@@ -94,7 +94,13 @@ def contents_articles():
 
 
 EXPECTED = contents_articles()
-EXPECTED_NUMS = [n for n, _ in EXPECTED]
+# The contents page writes some numbers with a hyphen ("243-I", "243Z-O", "371-I") so they can't be
+# read as Roman numerals; the body may print them without it ("243I"). Compare without hyphens.
+def num_key(n):
+    return n.replace("-", "")
+
+
+EXPECTED_NUMS = [num_key(n) for n, _ in EXPECTED]
 
 # ---------------------------------------------------------------- 2-5. lines -> paragraphs
 footnotes = {}          # global id -> text
@@ -250,7 +256,7 @@ for pno in range(BODY_START, len(doc)):
         })
 
 # join lines into paragraphs: a line at the left margin continues the one before it
-LABEL_RE = re.compile(r"^(?:\[\^\d+\])*[\[\s\"“*]*(?:\(\d+[A-Z]*\)|\([a-z]{1,3}\)|\([ivxl]+\)|\d+[A-Z]*\.\s|Provided|Explanation|Note|PART |CHAPTER )")
+LABEL_RE = re.compile(r"^(?:\[\^\d+\])*[\[\s\"“*]*(?:\(\d+[A-Z]*\)|\([a-z]{1,3}\)|\([ivxl]+\)|\d+[A-Z]*(?:-[A-Z]+)?\.\s|Provided|Explanation|Note|PART |CHAPTER )")
 def is_heading(p):
     plain = re.sub(r"\[\^\d+\]", "", p["text"]).strip("[] ")
     return p["x"] > 180 and len(plain) < 90 and (p["all_bold"] or plain.isupper() or p["all_italic"])
@@ -278,7 +284,7 @@ SCHED_RE = re.compile(r"^(?:\[\^\d+\])?\[?(" + "|".join(ORD) + r") SCHEDULE\]?(.
 PART_RE = re.compile(r"^(?:\[\^\d+\])*\s*\[?PART ([IVXL]+[A-C]?)\]?$")
 CHAP_RE = re.compile(r"^(?:\[\^\d+\])?\[?CHAPTER ([IVXL]+[A-Z]?)\.?\s*" + DASH + r"?\s*(.*)$")
 APPX_RE = re.compile(r"^APPENDIX ([IVX]+)$")
-ART_RE = re.compile(r"^((?:\[\^\d+\])*)\s*\[?(\d+[A-Z]*)\.\s*(.*)$")
+ART_RE = re.compile(r"^((?:\[\^\d+\])*)\s*\[?(\d+[A-Z]*(?:-[A-Z]+)?)\.\s*(.*)$")
 
 preamble, articles, schedules, appendices, parts = [], [], [], [], []
 mode = "preamble"
@@ -366,15 +372,15 @@ for p in joined:
         prev_sub, last_was_sub = last_was_sub, False
         m = ART_RE.match(t)
         window = EXPECTED_NUMS[expect_i:expect_i + 3]
-        if m and m.group(2) in window:
+        if m and num_key(m.group(2)) in window:
             # numbers we jumped over are printed nowhere in the body (e.g. Part VII, art. 238)
-            for skipped in window[:window.index(m.group(2))]:
+            for skipped in window[:window.index(num_key(m.group(2)))]:
                 empty_parts = [pt["number"] for pt in parts[:-1] if not any(x["part"] == pt["number"] for x in articles)]
                 articles.append({"number": skipped, "title": "", "part": empty_parts[-1] if empty_parts else cur_part["number"],
                                  "chapter": None, "heading": None, "page": None,
                                  "paragraphs": [], "raw_first": f"{skipped}. [Not printed]—Omitted along with the whole Part (see the Part's footnote)."})
                 skipped_nums.append(skipped)
-            expect_i += window.index(m.group(2)) + 1
+            expect_i += window.index(num_key(m.group(2))) + 1
             cur = new_article(m.group(2), m.group(3), p["page"], m.group(1))
             articles.append(cur)
             continue
@@ -416,7 +422,7 @@ def finish_article(a, title_lookup):
     short = len(" ".join(a["paragraphs"])) < 400
     whole = first + " " + " ".join(after_first)
     a["omitted"] = (short and bool(re.search(r"Omitted|\bsubs\. by articles", whole))) or a["number"] in skipped_nums
-    official = title_lookup.get(a["number"])
+    official = title_lookup.get(num_key(a["number"]))
     title = re.sub(r"\[\^\d+\]", "", official or a["title"]).strip(" []")
     title = re.sub(r"\s*[.\]]*\s*" + DASH + r"\s*Omitted.*$", "", title).strip(" []")
     if title.endswith(".") and not title.endswith("etc."):
@@ -433,7 +439,7 @@ def finish_article(a, title_lookup):
     return a
 
 
-titles = dict(EXPECTED)
+titles = {num_key(n): t for n, t in EXPECTED}
 articles = [finish_article(a, titles) for a in articles]
 for pt in parts:
     pt["footnotes"] = collect_notes(pt.pop("notes_src"))
