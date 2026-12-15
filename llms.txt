@@ -1,6 +1,6 @@
 # Constitution of India (machine-readable)
 
-> The full Constitution of India as clean Markdown (one file per Article) and JSON, built from the Legislative Department's official 2026 English edition and checked against it. Text as on 10 September 2026, up to the 106th Amendment. Unofficial copy; check the official PDF for legal use.
+> The full Constitution of India as clean Markdown (one file per Article) and JSON, built from the Legislative Department's official 2026 English edition and checked against it, with later amendments applied from the Gazette. Text as on 12 December 2026, up to the 107th Amendment. Unofficial copy; check the official PDF for legal use.
 
 Fetch one Article directly: https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/articles/article-{NUMBER}.md (e.g. article-21.md, article-21A.md). Read AGENTS.md for how to quote and cite it.
 

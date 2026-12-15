@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "The Constitution of India",
-  "as_on": "10 September 2026",
-  "amendments_included_up_to": "The Constitution (One Hundred and Sixth Amendment) Act, 2023",
+  "as_on": "12 December 2026",
+  "amendments_included_up_to": "The Constitution (One Hundred and Seventh Amendment) Act, 2026",
   "also_includes": [
    "The Kerala (Alteration of Name) Act, 2026 (18 of 2026)"
   ],
@@ -14,8 +14,26 @@
    "articles_omitted": 35,
    "schedules": 12,
    "appendices": 3,
-   "footnotes": 779
+   "footnotes": 783
   },
+  "updates": [
+   {
+    "act": "The Constitution (One Hundred and Seventh Amendment) Act, 2026",
+    "assent": "2026-12-12",
+    "in_force": "2026-12-12",
+    "source": "Gazette of India, Extraordinary, Part II, Section 1, No. 53, 12 December 2026",
+    "articles_changed": [
+     "54",
+     "55",
+     "81",
+     "82",
+     "170",
+     "330",
+     "332",
+     "334A"
+    ]
+   }
+  ],
   "raw_base": "https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/",
   "full_json": "https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/data/constitution.json"
  },
@@ -3787,7 +3805,7 @@
   },
   {
    "number": "334A",
-   "title": "Reservation of seats and special representation to cease after certain period. Reservation of seats for women take effect",
+   "title": "Reservation of seats for women to take effect",
    "part": "XVI",
    "part_title": "Special Provisions relating to Certain Classes",
    "omitted": false,

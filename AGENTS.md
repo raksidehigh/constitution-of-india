@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/raksidehigh/constitution-of-india/main/article
 ## Rules for answering with this text
 
 1. **Quote, don't paraphrase,** when the user asks what an Article says. Give the Article number.
-2. **State the version.** The text is as on the date in `data/constitution.json` → `meta.as_on` (currently **10 September 2026**, up to the **106th Amendment**). Amendments passed after that date are not reflected until this repository is updated; say so if it matters.
+2. **State the version.** The text is as on the date in `data/constitution.json` → `meta.as_on` (currently **12 December 2026**, up to the **107th Amendment**). Amendments passed after that date are not reflected until this repository is updated; say so if it matters.
 3. **Mention amendments** when a footnote shows the wording was changed, and name the amending Act.
 4. **It is an unofficial copy.** For legal use, point to the official text at https://legislative.gov.in/constitution-of-india/.
 
@@ -39,4 +39,4 @@ For the history behind the text (all 106 amendments with their Bills and dates, 
 
 ## Cite as
 
-> Constitution of India, Article 21 (as on 10 September 2026). Machine-readable text: github.com/raksidehigh/constitution-of-india.
+> Constitution of India, Article 21 (as on 12 December 2026). Machine-readable text: github.com/raksidehigh/constitution-of-india.
